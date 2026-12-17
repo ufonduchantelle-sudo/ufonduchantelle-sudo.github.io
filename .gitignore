@@ -1,0 +1,17 @@
+# macOS system files
+.DS_Store
+
+# Quarto generated files
+.quarto/
+_site/
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.venv/
+
+# Temporarily exclude unfinished resume
+files/CHANTELLE UFONDU.pdf

@@ -1,0 +1,100 @@
+
+---
+title: "A little about me."
+---
+
+::: {.about-intro}
+Curiosity has always been at the heart of who I am.
+:::
+
+Growing up, I was drawn to the world of business and constantly found myself exploring new interests, experimenting with different hobbies, and seeking opportunities to learn. That desire to understand, create, and explore continues to shape both my personal and professional journey.
+
+I have always appreciated nuance. I believe there is rarely just one way to understand a problem, a person, or an experience. I enjoy exploring different perspectives, challenging my assumptions, and discovering connections between seemingly unrelated ideas.
+
+## My Journey
+
+My decision to pursue business management was inspired by a former teacher and mentor who reshaped my understanding of leadership.
+
+::: {.personal-quote}
+Leadership is not reserved for the bold and charismatic; it is an opportunity to build others up.
+:::
+
+This perspective shaped my undergraduate experience at Grand Canyon University, where I explored leadership, market research, marketing, and business analytics.
+
+Ultimately, that same curiosity led me to pursue a Master of Science in Business Analytics at Pepperdine University. I find genuine satisfaction in exploring complex questions, uncovering patterns, and making sense of information.
+
+For me, analytics is another avenue through which I can indulge my curiosity while addressing meaningful business challenges.
+
+## What Interests Me
+
+::: {.interest-grid}
+
+::: {.interest-tag}
+Business Strategy
+:::
+
+::: {.interest-tag}
+Business Analytics
+:::
+
+::: {.interest-tag}
+Consulting
+:::
+
+::: {.interest-tag}
+Research
+:::
+
+::: {.interest-tag}
+Artificial Intelligence
+:::
+
+::: {.interest-tag}
+Emerging Technologies
+:::
+
+:::
+
+I am particularly interested in how these disciplines intersect, how organizations navigate complexity, and how data and technology can inform decisions without losing sight of the people behind them.
+
+## Education
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .education-card}
+
+### Pepperdine University
+
+Master of Science in Business Analytics
+
+*Expected August 2027*
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .education-card}
+
+### Grand Canyon University
+
+Bachelor of Science in Business Management
+
+Minors in Business Analytics and Marketing
+
+*Summa Cum Laude | April 2026*
+
+:::
+
+:::
+
+## Beyond the Professional
+
+My curiosity extends well beyond business and analytics. I enjoy songwriting, writing poetry, and exploring new interests simply for the joy of learning.
+
+I value creativity just as much as analytical thinking, and I enjoy having space for both in my life.
+
+Above all, I hope to never lose my curiosity, my appreciation for nuance, or my willingness to see the world a little differently.
+
+::: {.about-signature}
+Curiously,
+
+Chantelle
+:::

@@ -1,0 +1,335 @@
+
+---
+title: "Los Angeles 311 Service Analytics"
+subtitle: "Evaluating municipal service delivery, operational efficiency, and equity"
+page-layout: full
+toc: true
+toc-title: "Case Study"
+toc-depth: 2
+---
+
+[← Back to Analytics & Research](../analytics.qmd)
+
+::: {.case-meta}
+PUBLIC SECTOR ANALYTICS · DATABASE MANAGEMENT · OPERATIONAL RESEARCH
+:::
+
+A data-driven investigation into municipal service delivery across Los Angeles, examining operational performance, service resolution, geographic disparities, and socioeconomic equity to identify opportunities for more effective public service delivery.
+
+::: {.grid .case-metrics}
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+423,053
+:::
+
+::: {.metric-label}
+Service requests
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+91.8%
+:::
+
+::: {.metric-label}
+Closure rate
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+3.85
+:::
+
+::: {.metric-label}
+Avg. resolution (days)
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+115
+:::
+
+::: {.metric-label}
+ZIP codes in equity analysis
+:::
+
+:::
+
+:::
+
+## Project Overview
+
+::: {.case-information}
+
+**Project Type:** Collaborative graduate analytics project
+
+**Institution:** Pepperdine Graziadio Business School
+
+**Year:** 2026
+
+**Tools:** SQL, SQLite, Python, Data Visualization
+
+**Focus:** Relational database management, operational performance, socioeconomic analysis, and strategic recommendations
+
+**Deliverables:** SQL queries, analytical visualizations, research synthesis, and a strategic whitepaper
+
+:::
+
+This project examined how municipal service request data could be leveraged to evaluate operational performance and identify opportunities for improving public service delivery.
+
+My individual contribution focused on querying and analyzing the relational database, developing analytical visualizations, interpreting operational and socioeconomic patterns, and translating findings into actionable recommendations.
+
+## Business Context
+
+Municipal governments must allocate limited resources across communities with varying service needs, infrastructure conditions, and socioeconomic characteristics.
+
+The Los Angeles 311 system provides residents with multiple channels for reporting non-emergency service requests, ranging from graffiti removal and illegal dumping to streetlight maintenance.
+
+Analyzing these requests provides an opportunity to evaluate service delivery, identify operational bottlenecks, and investigate whether service outcomes vary across communities.
+
+The analysis was guided by five central questions:
+
+- Which service categories generate the greatest operational demand?
+- How efficiently are service requests resolved?
+- How does resolution performance vary across reporting channels?
+- What geographic patterns exist in service demand?
+- Is neighborhood income associated with differences in service resolution?
+
+
+## Database Architecture & Data Integration
+
+The project utilized a relational SQLite database integrating municipal service request records with external socioeconomic data and a derived agency reference table.
+
+| Table | Records | Data Source |
+|---|---:|---|
+| requests | 423,053 | City of Los Angeles 311 data |
+| zip_reference | 130 | U.S. Census Bureau data |
+| agency_dimension | 10 | Derived from the original service request dataset |
+
+### External Data Integration
+
+To extend the analysis beyond operational performance, socioeconomic data from the U.S. Census Bureau was integrated into the database through the creation of the `zip_reference` table.
+
+This enabled the analysis of relationships between neighborhood income and municipal service resolution, introducing a socioeconomic dimension that was not available in the original service request dataset.
+
+### Derived Agency Dimension
+
+The `agency_dimension` table was constructed from the original service request data rather than obtained from an external source.
+
+Separating agency-level information into a dedicated reference table supported a more structured relational database design and facilitated agency-level analysis.
+
+### Relational Analysis
+
+The integration of these three tables enabled multidimensional analysis across service categories, geographic locations, socioeconomic characteristics, and responsible agencies.
+
+SQL joins, aggregations, and conditional queries were used to transform the underlying records into meaningful operational and strategic insights.
+
+
+## Analytical Methodology
+
+| Method | Analytical Purpose |
+|---|---|
+| SQL joins | Integrate service request and reference data |
+| Aggregation and grouping | Calculate service volume and performance indicators |
+| Conditional analysis | Compare service categories and request statuses |
+| Resolution time analysis | Evaluate operational efficiency |
+| Geographic aggregation | Identify spatial concentrations of demand |
+| Pearson correlation | Evaluate linear relationships between income and resolution time |
+| Spearman correlation | Evaluate rank-based relationships |
+| Data visualization | Communicate operational and socioeconomic patterns |
+
+Resolution time analysis focused on closed requests. The socioeconomic analysis included ZIP codes with at least 30 closed service requests to reduce the influence of low-volume observations.
+
+## Key Findings
+
+Select a finding to explore the supporting analysis and business implications.
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="01 — Strong overall closure performance masks resolution variability"}
+
+Of the 423,053 service requests analyzed, 388,351 were classified as closed, representing a closure rate of approximately 91.8%.
+
+| Performance Indicator | Result |
+|---|---:|
+| Average resolution time | 3.85 days |
+| Median resolution time | 1.06 days |
+| 90th percentile resolution time | 6.35 days |
+
+The difference between the mean and median suggests a right-skewed distribution, with longer-running requests contributing disproportionately to the average.
+
+**Business Implication**
+
+Closure rates should be evaluated alongside median resolution times, upper-percentile performance, and outstanding request backlogs.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="02 — Two service categories account for over 72% of total demand"}
+
+Bulky item collection and graffiti removal represented the largest service request categories.
+
+| Service Category | Requests | Share |
+|---|---:|---:|
+| Bulky Items | 167,524 | 39.6% |
+| Graffiti | 138,340 | 32.7% |
+| Illegal Dumping | 32,751 | 7.7% |
+| Metal/Appliances | 26,078 | 6.2% |
+| Encampment | 24,100 | 5.7% |
+
+Together, bulky item collection and graffiti removal accounted for approximately 72.3% of all requests.
+
+**Business Implication**
+
+Process improvements within high-volume service categories could have a substantial impact on overall operational efficiency.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="03 — Streetlight maintenance represents a significant operational bottleneck"}
+
+Resolution performance varied considerably across service categories.
+
+| Service Category | Average Resolution |
+|---|---:|
+| Graffiti | 1.85 days |
+| Bulky Items | 2.92 days |
+| Illegal Dumping | 3.05 days |
+| Multiple Streetlight Issues | 71.46 days |
+| Single Streetlight Issues | 86.18 days |
+
+Although streetlight requests represented a relatively small proportion of total demand, their resolution times were substantially longer than those of other major service categories.
+
+**Business Implication**
+
+Streetlight maintenance warrants targeted investigation into resource availability, infrastructure constraints, maintenance processes, and service backlogs.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="04 — Reporting channels exhibit distinct operational patterns"}
+
+Residents and municipal personnel submitted requests through multiple reporting channels.
+
+| Reporting Channel | Requests | Share |
+|---|---:|---:|
+| Mobile App | 142,059 | 33.58% |
+| Call | 129,979 | 30.72% |
+| Driver Self Report | 84,765 | 20.04% |
+| Self Service | 64,132 | 15.16% |
+
+Driver-reported requests exhibited shorter average resolution times than the other major reporting channels.
+
+However, differences in service category composition and reporting processes may contribute to these patterns.
+
+**Business Implication**
+
+Channel performance should be evaluated within comparable service categories before attributing differences to the effectiveness of individual reporting methods.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="05 — Neighborhood income and resolution time exhibit a nuanced relationship"}
+
+The socioeconomic analysis examined the relationship between median household income and average service resolution time across 115 ZIP codes.
+
+| Statistical Measure | Result | Significance |
+|---|---:|---:|
+| Pearson correlation | 0.410 | p < 0.001 |
+| Spearman correlation | 0.219 | p = 0.019 |
+
+Higher median household income was associated with longer average resolution times in the analyzed ZIP codes.
+
+The weaker Spearman correlation suggests that the relationship is less pronounced when evaluated using ranks rather than raw values.
+
+These findings challenge the assumption that higher-income communities necessarily experience faster municipal service resolution.
+
+However, the observed association does not establish causality or demonstrate equitable service delivery.
+
+**Business Implication**
+
+Further equity analysis should account for service category, request complexity, infrastructure conditions, reporting behavior, and geographic differences.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="06 — Geographic concentrations reveal opportunities for targeted resource allocation"}
+
+Spatial aggregation of service request coordinates identified geographic concentrations of municipal service demand.
+
+Several geographic clusters contained thousands of recorded requests, with the highest-volume rounded coordinate cluster containing approximately 4,860 requests.
+
+These concentrations provide an initial indication of areas that may benefit from targeted operational investigation.
+
+**Business Implication**
+
+Geographic demand patterns can support localized resource planning, proactive maintenance, and more focused service delivery strategies.
+
+:::
+
+## Strategic Recommendations
+
+::: {.recommendation-card}
+
+### Prioritize High-Volume Service Categories
+
+Evaluate opportunities to streamline bulky item collection and graffiti removal processes, given their substantial contribution to overall municipal service demand.
+
+:::
+
+::: {.recommendation-card}
+
+### Investigate Infrastructure Maintenance Bottlenecks
+
+Conduct a targeted operational review of streetlight maintenance to identify potential causes of prolonged resolution times and develop category-specific performance measures.
+
+:::
+
+::: {.recommendation-card}
+
+### Develop Multidimensional Performance Indicators
+
+Supplement overall closure rates with median resolution times, upper-percentile measures, outstanding request age, and service-specific performance indicators.
+
+:::
+
+::: {.recommendation-card}
+
+### Strengthen Geographic and Socioeconomic Analysis
+
+Incorporate service category, infrastructure conditions, population characteristics, and reporting behavior into future evaluations of service equity.
+
+:::
+
+## Limitations & Future Development
+
+The analysis is based on recorded service requests rather than a comprehensive measure of community needs.
+
+Differences in reporting behavior, service complexity, and infrastructure conditions may influence observed geographic and socioeconomic patterns.
+
+Resolution time analysis based on closed requests may also exclude unresolved cases with substantial outstanding durations.
+
+Future development could include:
+
+- Interactive geographic and operational dashboards
+- Service-specific performance monitoring
+- Multivariate analysis of resolution times
+- Population-adjusted service request rates
+- Predictive modeling of service demand
+- Backlog and unresolved request analysis
+
+## Project Reflection
+
+This project strengthened my ability to use relational databases and SQL as analytical tools for investigating complex operational challenges.
+
+Beyond extracting and aggregating data, the project required careful interpretation of statistical relationships, consideration of alternative explanations, and synthesis of findings into practical recommendations.
+
+It reinforced the importance of approaching analytical problems from multiple perspectives, particularly when evaluating public service performance and socioeconomic equity.
+
+---
+
+[← Explore More Projects](../analytics.qmd){.btn .btn-outline-primary}

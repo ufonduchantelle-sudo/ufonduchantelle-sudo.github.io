@@ -1,0 +1,50 @@
+---
+title: "Leadership & Community"
+subtitle: "Creating meaningful experiences, building connections, and driving impact."
+page-layout: full
+toc: false
+---
+
+::: {.sus-intro}
+
+LEADERSHIP · SERVICE · COMMUNITY
+
+## Leadership with intention.
+
+Beyond analytics, my experiences in student leadership have shaped how I approach collaboration, problem-solving, and community engagement.
+
+I am passionate about bringing people and ideas together, creating meaningful experiences, and translating a shared vision into action.
+
+:::
+
+## Selected Initiatives
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .leadership-card}
+
+![](images/sustainability/cutephoto.jpg){.leadership-cover width=75%}
+
+### ASGCU | Sustainability
+
+**Student Engagement · Creative Strategy · Sustainability**
+
+From campus-wide sustainability campaigns to creative storytelling, my experience with ASGCU allowed me to combine strategic planning, student engagement, and creative direction to make sustainability more accessible and meaningful.
+
+[Explore Sustainability Initiatives](projects/sustainability.qmd){.btn .btn-outline-success}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .leadership-card}
+
+### TEDx | Ideas Worth Spreading
+
+**Speaker Development · Team Leadership · Storytelling**
+
+My experience with TEDx has strengthened my appreciation for storytelling, the power of ideas, and the work that goes into bringing those ideas to life.
+
+[Explore My TEDx Journey](tedx.qmd){.btn .btn-outline-success}
+
+:::
+
+:::

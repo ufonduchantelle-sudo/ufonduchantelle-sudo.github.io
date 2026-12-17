@@ -1,0 +1,303 @@
+
+---
+title: "NYC Citi Bike Analytics"
+subtitle: "Understanding urban mobility through data"
+page-layout: full
+toc: true
+toc-title: "Case Study"
+toc-depth: 2
+---
+
+[← Back to Analytics & Research](../analytics.qmd)
+
+::: {.case-meta}
+MOBILITY ANALYTICS · STATISTICAL MODELING · BUSINESS INTELLIGENCE
+:::
+
+An end-to-end analytical investigation into New York City's bike-sharing network, examining rider behavior, demand patterns, and station-level operations to identify opportunities for improved operational decision-making.
+
+[Explore Live Dashboard](https://nyccitibike-explorer.streamlit.app/){.btn .btn-primary target="_blank"}
+
+
+::: {.grid .case-metrics}
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+982,319
+:::
+
+::: {.metric-label}
+Trips analyzed
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+2,361
+:::
+
+::: {.metric-label}
+Unique start stations
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+83%
+:::
+
+::: {.metric-label}
+Member trips
+:::
+
+:::
+
+::: {.g-col-6 .g-col-md-3 .case-metric}
+
+::: {.metric-value}
+12.5
+:::
+
+::: {.metric-label}
+Avg. duration (min)
+:::
+
+:::
+
+:::
+
+
+## Project Overview
+
+::: {.case-information}
+
+**Project Type:** Self-directed analytical project building upon graduate coursework
+
+**Institution:** Pepperdine Graziadio Business School
+
+**Year:** 2026
+
+**Tools:** Python, Pandas, NumPy, SciPy, Statsmodels, Plotly, Streamlit, Folium, GitHub
+
+**Focus:** Data preparation, statistical inference, operational analytics, geospatial visualization, and interactive application development
+
+:::
+
+This project originated as a collaborative graduate assignment focused on data cleaning, exploratory analysis, and dashboard development. Recognizing the broader analytical potential of the dataset, I independently expanded the project into a comprehensive investigation of rider behavior, demand patterns, and bike-sharing operations.
+
+My independent work incorporated statistical hypothesis testing, regression modeling, geospatial analysis, station-level imbalance assessment, and the development of a deployed, interactive analytics application.
+
+## Business Context
+
+Bike-sharing networks must continuously balance bicycle availability with fluctuating demand across locations and time periods.
+
+Understanding when, where, and how customers use these services can support more effective resource allocation, station management, and bicycle redistribution.
+
+The analysis was guided by the following business questions:
+
+- How does demand vary across hours and days of the week?
+- How do member and casual riders differ in their usage patterns?
+- What relationships exist between rider type, bicycle type, and trip duration?
+- Which stations experience substantial differences between departures and arrivals?
+- How can these insights inform operational planning?
+
+## Data Preparation
+
+The original dataset contained approximately 983,000 trip records.
+
+Data preparation involved evaluating data quality, processing timestamps, deriving trip durations, standardizing relevant fields, and preparing station-level and temporal variables for analysis.
+
+The final analytical dataset contained 982,319 trips.
+
+Key variables included:
+
+- Ride identifiers and bicycle types
+- Trip start and end timestamps
+- Start and end station information
+- Geographic coordinates
+- Rider membership categories
+- Calculated trip duration
+
+## Analytical Methodology
+
+The project combined descriptive analytics, statistical inference, and geospatial analysis.
+
+| Method | Analytical Purpose |
+|---|---|
+| Exploratory data analysis | Identify distributions, trends, and usage patterns |
+| Welch's t-test | Compare average trip duration across rider groups |
+| Chi-square test | Evaluate association between rider type and time of day |
+| Two-proportion z-test | Compare electric bicycle usage across rider groups |
+| Two-way ANOVA | Examine rider type, bicycle type, and their interaction |
+| Regression analysis | Estimate relationships with trip duration |
+| Geospatial analysis | Identify spatial patterns and station imbalances |
+
+Statistical significance was considered alongside practical significance and operational relevance.
+
+
+## Key Findings
+
+Select a finding to explore the supporting analysis and business implications.
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="01 — Rider behavior differs across customer segments | 83% member trips"}
+
+Members accounted for approximately 816,150 trips, while casual riders accounted for 166,169 trips.
+
+The comparison of trip duration between rider groups produced a statistically significant result, with a Welch's t-statistic of approximately 80.85 and Cohen's d of 0.33.
+
+Although the difference was statistically significant, the effect size indicates a relatively modest standardized difference.
+
+**Business Implication**
+
+Customer segmentation can support more targeted operational planning and customer engagement.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="02 — Demand follows distinct temporal patterns | Morning and evening peaks"}
+
+Trip activity exhibited morning and evening demand peaks, consistent with recurring commuting patterns.
+
+The association between rider type and time of day was statistically significant, suggesting that customer segments exhibit different temporal usage behaviors.
+
+**Business Implication**
+
+These patterns can inform time-sensitive operational planning and bicycle availability strategies.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="03 — Bicycle type and rider type interact | 72.5% electric bicycle usage"}
+
+Electric bicycles accounted for approximately 72.5% of all trips.
+
+The analysis identified a statistically significant interaction between bicycle type and rider membership category when examining trip duration.
+
+| Rider Type | Classic Bicycle | Electric Bicycle |
+|---|---:|---:|
+| Casual | 14.10 min | 11.57 min |
+| Member | 7.97 min | 9.05 min |
+
+The relationship between bicycle type and trip duration therefore varies across customer segments.
+
+**Business Implication**
+
+Bicycle allocation strategies should consider differences in usage across customer segments.
+
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="04 — Station imbalances reveal operational opportunities | 5,074 net inflow at Pier 61"}
+
+Station-level analysis identified substantial differences between bicycle departures and arrivals.
+
+Pier 61 recorded approximately 3,450 departures and 8,524 arrivals, resulting in a net inflow of 5,074 trips.
+
+**Business Implication**
+
+These imbalances can help identify stations that warrant further investigation for bicycle redistribution and capacity planning.
+
+:::
+
+
+## From Coursework to Independent Research
+
+Recognizing opportunities to extract deeper insights from the dataset, I independently expanded the original coursework beyond descriptive visualization into statistical inference, operational analysis, and interactive application development.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .case-information}
+
+### Original Coursework
+
+- Data cleaning and preparation
+- Exploratory data analysis
+- Descriptive visualizations
+- Dashboard development
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .independent-card}
+
+### Independent Extension
+
+- Statistical hypothesis testing
+- Effect size analysis
+- Regression modeling
+- Interaction effect analysis
+- Rider segmentation
+- Geospatial analysis
+- Station imbalance assessment
+- Operational recommendations
+- Interactive application development
+- Cloud deployment and optimization
+
+:::
+
+:::
+
+### Interactive Analytics Application
+
+To make the expanded analysis accessible and actionable, I independently developed and deployed a multipage Streamlit application.
+
+The application includes:
+
+- **Overview:** Key performance indicators and system-wide usage patterns.
+- **Daily Demand Explorer:** Temporal demand analysis and hourly activity.
+- **Rider Segmentation:** Comparisons across membership and bicycle categories.
+- **Station Explorer:** Station-level activity and redistribution indicators.
+- **Geospatial Analysis:** Geographic visualization of bike-sharing activity.
+- **Methodology:** Documentation of the analytical approach.
+
+Additional development included interactive station selection, hourly activity heatmaps, minimum activity thresholds, caching, and conversion of the dataset to Parquet to support deployment efficiency.
+
+The result was a transition from static descriptive dashboards to an interactive analytical environment designed to support deeper exploration and operational decision-making.
+
+[Launch Interactive Dashboard](https://nyccitibike-explorer.streamlit.app/){.btn .btn-primary target="_blank"}
+
+
+## Business Recommendations
+
+::: {.recommendation-card}
+
+### Demand-Based Resource Allocation
+
+Use recurring hourly and daily demand patterns to inform bicycle availability and operational staffing.
+
+:::
+
+::: {.recommendation-card}
+
+### Targeted Bicycle Redistribution
+
+Prioritize further investigation of stations with substantial and persistent differences between arrivals and departures.
+
+:::
+
+::: {.recommendation-card}
+
+### Customer Segmentation
+
+Incorporate differences in member and casual rider behavior into service planning, customer engagement, and bicycle allocation strategies.
+
+:::
+
+## Limitations & Future Development
+
+The analysis relies on historical trip records and identifies associations rather than causal relationships.
+
+Trip records alone cannot establish real-time bicycle availability, unmet demand, or the precise operational requirements of individual stations.
+
+Future development could incorporate weather conditions, station capacity, seasonal trends, real-time availability, and predictive demand modeling.
+
+## Project Reflection
+
+This project strengthened my ability to work with large datasets, evaluate statistical relationships, and translate analytical findings into practical business considerations.
+
+Developing the interactive application independently also provided an opportunity to move beyond static analysis and explore how analytical tools can support ongoing decision-making.
+
+---
+
+[← Explore More Projects](../analytics.qmd){.btn .btn-outline-primary}

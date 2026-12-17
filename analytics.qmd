@@ -1,0 +1,137 @@
+
+---
+title: "Analytics & Research"
+page-layout: full
+---
+
+::: {.analytics-intro}
+
+Exploring complex questions through data, research, and analytical thinking.
+
+:::
+
+A collection of my analytical work across statistical modeling, database management, business intelligence, and operational research. Each project reflects my approach to understanding business problems, evaluating evidence, and translating findings into meaningful insights.
+
+## Selected Projects
+
+::: {.analytics-project}
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .project-visual}
+
+::: {.project-category}
+01 / MOBILITY & OPERATIONS
+:::
+
+::: {.project-metric}
+982K+
+:::
+
+Trips analyzed
+
+:::
+
+::: {.g-col-12 .g-col-md-8 .project-details}
+
+### NYC Citi Bike Analytics
+
+An exploration of urban mobility, rider behavior, demand patterns, and station-level operations across New York City's bike-sharing network.
+
+**Analytical Focus**
+
+Statistical modeling, rider segmentation, geospatial analysis, demand patterns, and station redistribution.
+
+**Tools & Technologies**
+
+Python · Pandas · SciPy · Statsmodels · Plotly · Streamlit
+
+[View Case Study](projects/citibike.qmd){.btn .btn-primary}
+
+[Live Dashboard](https://nyccitibike-explorer.streamlit.app/){.btn .btn-outline-primary target="_blank"}
+
+:::
+
+:::
+
+:::
+
+::: {.analytics-project}
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .project-visual}
+
+::: {.project-category}
+02 / PUBLIC SECTOR ANALYTICS
+:::
+
+::: {.project-metric}
+423K+
+:::
+
+Service requests analyzed
+
+:::
+
+::: {.g-col-12 .g-col-md-8 .project-details}
+
+### Los Angeles 311 Service Analytics
+
+An investigation into municipal service delivery, operational efficiency, geographic disparities, and socioeconomic equity across Los Angeles.
+
+**Analytical Focus**
+
+Relational databases, SQL querying, service resolution, spatial hotspots, and income-based equity analysis.
+
+**Tools & Technologies**
+
+SQL · SQLite · Python · Data Visualization
+
+[View Case Study](projects/la311.qmd){.btn .btn-primary}
+
+:::
+
+:::
+
+:::
+
+::: {.analytics-project}
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .project-visual}
+
+::: {.project-category}
+03 / PEOPLE ANALYTICS
+:::
+
+::: {.project-metric}
+HR
+:::
+
+Employee attrition research
+
+:::
+
+::: {.g-col-12 .g-col-md-8 .project-details}
+
+### North Loop Employee Attrition
+
+An analytical investigation into employee attrition and the organizational factors associated with workforce retention.
+
+**Analytical Focus**
+
+Statistical analysis, employee behavior, and workforce decision-making.
+
+**Tools & Technologies**
+
+SPSS · Statistical Modeling
+
+[View Case Study](projects/northloop.qmd){.btn .btn-primary}
+
+:::
+
+:::
+
+:::

@@ -1,0 +1,227 @@
+
+---
+title: "Northloop Employee Attrition"
+subtitle: "Translating predictive analytics into workforce retention strategies"
+page-layout: full
+toc: true
+toc-title: "Case Study"
+toc-depth: 2
+---
+
+[← Back to Analytics & Research](../analytics.qmd)
+
+::: {.hero-label}
+PEOPLE ANALYTICS · PREDICTIVE MODELING · BUSINESS STRATEGY
+:::
+
+A statistical investigation into employee attrition, combining explanatory and predictive modeling to identify workforce retention signals and develop actionable strategies within organizational resource constraints.
+
+
+::: {.grid .northloop-metrics}
+
+::: {.g-col-6 .g-col-md-3 .nl-metric}
+::: {.nl-label}
+VALIDATION SAMPLE
+:::
+::: {.nl-number}
+4,156
+:::
+Employee-months tested
+:::
+
+::: {.g-col-6 .g-col-md-3 .nl-metric}
+::: {.nl-label}
+MODEL PRECISION
+:::
+::: {.nl-number}
+24.3%
+:::
+Positive predictions
+:::
+
+::: {.g-col-6 .g-col-md-3 .nl-metric .nl-featured}
+::: {.nl-label}
+PREDICTIVE LIFT
+:::
+::: {.nl-number}
+3.06×
+:::
+Over random selection
+:::
+
+::: {.g-col-6 .g-col-md-3 .nl-metric}
+::: {.nl-label}
+MODEL RECALL
+:::
+::: {.nl-number}
+31.8%
+:::
+Positive cases captured
+:::
+
+:::
+
+
+## Project Overview
+
+::: {.finding-card}
+**Project Type:** Collaborative graduate statistical analysis and business consulting case
+
+**Institution:** Pepperdine Graziadio Business School
+
+**Year:** 2026
+
+**Tools:** Python, Pandas, NumPy, IBM SPSS Statistics
+
+**Methods:** Binary Logistic Regression, Generalized Estimating Equations (GEE), Hypothesis Testing, Interaction Analysis, Predictive Model Evaluation
+:::
+
+## Business Context
+
+Northloop Software, a fictional organization represented through synthetic workforce data, faced increasing employee attrition and limited capacity to conduct proactive retention conversations.
+
+With HR Business Partners able to conduct approximately 40 conversations per month, the challenge extended beyond understanding employee departures to determining how limited organizational resources could be allocated effectively.
+
+The project addressed two central questions:
+
+- Which employee and organizational characteristics are associated with voluntary attrition?
+- How can predictive modeling support the prioritization of employee retention initiatives?
+
+## Data Preparation & Feature Engineering
+
+The cleaned dataset contained 14,851 employee-month observations representing 901 unique employees.
+
+Data preparation combined Python-based preprocessing with statistical transformations in SPSS.
+
+Key procedures included:
+
+- Removal of duplicate observations.
+- Standardization of regional, departmental, and job-level classifications.
+- Treatment of missing work arrangement information.
+- Standardization of sales quota measurements.
+- Creation of categorical quota performance levels.
+- Extraction of temporal features from employee snapshot dates.
+- Categorization of employee tenure to investigate nonlinear relationships.
+- Creation of employee-exclusive training and testing partitions.
+
+## Analytical Methodology
+
+### Explanatory Modeling
+
+Generalized Estimating Equations (GEE) with a binomial distribution and logit link were used to investigate factors associated with voluntary employee attrition.
+
+Because employees appeared repeatedly across monthly snapshots, observations were clustered by employee ID to account for within-employee dependence.
+
+The analysis examined career progression, tenure, organizational instability, departmental differences, and interaction effects.
+
+### Predictive Modeling
+
+Binary logistic regression was used to estimate the likelihood of voluntary employee exit within the following three months.
+
+An approximately 70/30 training and testing split was implemented at the employee level, ensuring that individual employees did not appear in both partitions.
+
+Two alternative predictive model specifications were evaluated using held-out observations.
+
+Rather than relying exclusively on classification accuracy, model performance was assessed through precision, recall, and lift relative to the observed baseline.
+
+## Key Findings
+
+::: {.callout-note collapse="true" title="01 — Career stagnation is associated with increased attrition odds"}
+
+Each additional month since an employee's last career move was associated with approximately 3.9% higher adjusted odds of voluntary exit.
+
+- Odds Ratio: 1.039
+- 95% Confidence Interval: 1.027–1.051
+- Statistical Significance: p < .001
+
+This finding supports the importance of proactive career development conversations and internal mobility opportunities.
+
+:::
+
+::: {.callout-note collapse="true" title="02 — Attrition risk exhibits a nonlinear tenure relationship"}
+
+Employees with 18–28 months of tenure exhibited approximately 85.9% higher adjusted odds of voluntary exit compared with employees with at least 40 months of tenure.
+
+- Odds Ratio: 1.859
+- 95% Confidence Interval: 1.308–2.640
+- Statistical Significance: p = .001
+
+The findings suggest that retention initiatives may benefit from targeting specific stages of the employee lifecycle rather than treating tenure as a uniform risk factor.
+
+:::
+
+::: {.callout-note collapse="true" title="03 — Organizational instability provides additional retention signals"}
+
+Recent territory changes and voluntary team departures were associated with increased employee attrition odds.
+
+Employees experiencing territory reassignment exhibited approximately 50.6% higher adjusted odds of voluntary exit compared with those without reassignment.
+
+Each additional voluntary team departure during the preceding six months was associated with approximately 10.7% higher adjusted odds.
+
+An exploratory interaction between work arrangement and manager changes was also statistically significant (p = .024).
+
+:::
+
+::: {.callout-note collapse="true" title="04 — Predictive usefulness extends beyond classification accuracy"}
+
+The low prevalence of voluntary attrition created a class imbalance challenge.
+
+A baseline model predicting no voluntary exits achieved approximately 92% accuracy but identified none of the positive observations.
+
+Model B identified 105 positive observations among 432 flagged employee-months, achieving 24.31% precision and approximately 3.06 times the observed baseline positive rate.
+
+This demonstrates the importance of aligning model evaluation with the intended business decision.
+
+:::
+
+## Predictive Model Evaluation
+
+| Evaluation Metric | Model A | Model B |
+|---|---:|---:|
+| Selected observations | 432 | 432 |
+| True positives | 101 | 105 |
+| Precision | 23.38% | 24.31% |
+| Recall | 30.61% | 31.82% |
+| Lift over baseline | 2.94× | 3.06× |
+| Classification accuracy | 86.53% | 86.72% |
+
+Model B demonstrated a modest descriptive advantage in identifying positive observations within the selected high-risk group.
+
+The results supported its consideration for a limited operational pilot rather than establishing definitive predictive superiority.
+
+## Strategic Recommendations
+
+### Career Development & Internal Mobility
+
+Introduce proactive career development conversations and structured internal mobility opportunities before prolonged periods without career progression.
+
+### Targeted Retention Support
+
+Develop employee lifecycle interventions focused on the mid-tenure period, while providing additional support to teams experiencing organizational disruption.
+
+### Capacity-Constrained Retention Strategy
+
+Develop a monthly risk-ranking process to prioritize up to 40 supportive employee conversations, subject to eligibility and HR capacity.
+
+### Responsible Implementation
+
+Use predictive scores as decision-support tools for supportive outreach rather than automated employment decisions.
+
+Monitor predictive calibration, fairness, employee outcomes, and intervention effectiveness throughout a limited pilot.
+
+## Limitations & Future Development
+
+- The analysis utilized synthetic case data rather than actual organizational records.
+- Observational relationships do not establish causality.
+- Employee-exclusive validation does not establish future-period predictive performance.
+- Repeated employee-month observations should not be interpreted as unique employee departures.
+- Additional temporal validation, calibration assessment, and fairness evaluation would be necessary before operational deployment.
+- Missing-value treatment and feature engineering should be reviewed for potential temporal data leakage.
+
+Future development could include a reproducible predictive modeling pipeline in Python, prospective validation, and an interactive workforce analytics dashboard.
+
+## Project Reflection
+
+This project demonstrates the importance of distinguishing statistical significance from predictive usefulness and translating analytical findings into practical business decisions.
+
+It also highlights the role of organizational context, resource constraints, and responsible implementation in determining whether a statistical model provides meaningful business value.

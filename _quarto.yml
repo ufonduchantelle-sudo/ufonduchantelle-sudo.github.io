@@ -1,0 +1,42 @@
+project:
+  type: website
+
+website:
+  title: "Chantelle Ufondu"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About Me
+      - href: analytics.qmd
+        text: Analytics & Research
+      - href: leadership.qmd
+        text: Leadership & Community
+      - href: tedx.qmd
+        text: TEDx
+      - href: resume.qmd
+        text: Resume
+
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/chantelle-ufondu
+      - icon: github
+        href: https://github.com/ufonduchantelle-sudo
+
+  page-footer:
+    left: "© 2026 Chantelle Ufondu"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/chantelle-ufondu
+      - icon: github
+        href: https://github.com/ufonduchantelle-sudo
+      - icon: envelope
+        href: mailto:ufonduchantelle@gmail.com
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
