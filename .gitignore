@@ -15,3 +15,5 @@ __pycache__/
 
 # Temporarily exclude unfinished resume
 files/CHANTELLE UFONDU.pdf
+/.quarto/
+**/*.quarto_ipynb
