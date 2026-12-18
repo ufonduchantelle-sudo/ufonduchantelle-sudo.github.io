@@ -1,0 +1,100 @@
+---
+title: "Leadership & Community"
+subtitle: "Creating meaningful experiences, building connections, and driving impact."
+page-layout: full
+toc: false
+---
+
+::: {.sus-intro}
+
+LEADERSHIP · SERVICE · COMMUNITY
+
+## Leadership with intention.
+
+My experiences in student leadership have shaped how I approach collaboration, problem-solving, and community engagement.
+
+I believe in bringing people and ideas together, developing others, and translating a shared vision into meaningful action.
+
+:::
+
+## Leadership in Action
+
+::: {.leadership-impact}
+
+SECRETARY OF STUDENT INITIATIVES · 2025–2026
+
+As an executive leader within ASGCU, I oversaw three departments — Sustainability, First Generation, and Freshman Class Council — guiding strategic planning, director development, and campus-wide initiatives.
+
+:::: {.leadership-metrics}
+
+::: {}
+[6,443]{.leadership-metric-value}
+
+Recorded event attendances
+:::
+
+::: {}
+[41]{.leadership-metric-value}
+
+Events & initiatives
+:::
+
+::: {}
+[3]{.leadership-metric-value}
+
+Departments overseen
+:::
+
+::::
+
+::: {.leadership-note}
+Collective impact of the ASGCU Initiatives Branch, 2025–2026. Attendance includes collaborative events and may include repeat attendees.
+:::
+
+:::
+
+## Selected Leadership Experiences
+
+::::: {.leadership-experiences}
+
+:::: {.leadership-feature-card}
+
+::: {.leadership-feature-image}
+![](images/sustainability/cutephoto.jpg)
+:::
+
+::: {.leadership-feature-label}
+ASGCU · 2023–2026
+:::
+
+### Making Sustainability Meaningful
+
+**Executive Leadership · Creative Strategy · Student Engagement**
+
+From developing campus-wide sustainability campaigns to overseeing multiple departments, my ASGCU journey reflects three years of creative problem-solving, team development, and community-centered leadership.
+
+[Explore My ASGCU Journey](projects/sustainability.qmd){.btn .btn-outline-primary}
+
+::::
+
+:::: {.leadership-feature-card}
+
+::: {.leadership-feature-image}
+![](images/tedx/team2026.JPEG)
+:::
+
+::: {.leadership-feature-label}
+TEDx · 2023–2026
+:::
+
+### Behind the Red Circle
+
+**Speaker Development · Editorial Strategy · Team Leadership**
+
+From researching and personally coaching speakers to co-leading speaker acquisition for the tenth annual event, my TEDx experience combined curiosity, critical thinking, storytelling, and collaborative leadership.
+
+[Explore My TEDx Journey](tedx.qmd){.btn .btn-outline-primary}
+
+::::
+
+:::::

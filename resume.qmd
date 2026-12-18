@@ -1,0 +1,22 @@
+
+---
+title: "Resume"
+page-layout: full
+toc: false
+---
+
+A snapshot of my professional experience, education, technical skills, and leadership journey.
+
+[Download Resume (PDF)](files/CHANTELLE%20UFONDU.pdf){.btn .btn-primary download="CHANTELLE UFONDU.pdf"}
+
+[Connect on LinkedIn](https://www.linkedin.com/in/chantelle-ufondu){.btn .btn-outline-primary target="_blank"}
+
+```{=html}
+<iframe
+  src="files/CHANTELLE%20UFONDU.pdf"
+  width="100%"
+  height="1000"
+  style="border: 1px solid #D9E2DC; border-radius: 6px;"
+  title="Chantelle Ufondu Resume">
+</iframe>
+```

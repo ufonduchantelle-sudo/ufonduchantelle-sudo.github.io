@@ -1,0 +1,305 @@
+---
+title: "Behind the Red Circle"
+page-layout: full
+toc: false
+lightbox: true
+---
+
+::::: {.ted-magazine-hero}
+
+:::: {.ted-hero-copy}
+
+::: {.ted-magazine-label}
+TEDxGRANDCANYONUNIVERSITY · 2023–2026
+:::
+
+# Behind the Red Circle. {.unlisted}
+
+Discovering ideas. Developing speakers. Bringing stories to life.
+
+## It started in the audience. {.unlisted}
+
+I attended my first TEDxGrandCanyonUniversity event as a freshman, captivated by the ideas and perspectives shared on stage. When I discovered the event was student-run, I knew I wanted to be part of it.
+
+What began as admiration became three of the most fulfilling years of my undergraduate experience, taking me from speaker acquisition and individual coaching to departmental leadership.
+
+::::
+
+:::: {.ted-hero-image}
+
+![Behind the scenes at TEDxGrandCanyonUniversity](images/tedx/speakersbandw.jpg)
+
+::::
+
+:::::
+
+## Finding Ideas Worth Spreading
+
+::: {.ted-magazine-label}
+SPEAKER ACQUISITION TEAM MEMBER · 2023–2025
+:::
+
+Some of my favorite moments with TEDx happened long before anyone stepped onto the stage.
+
+Through speaker research, hundreds of outreach emails, application evaluation, and candidate selection, I discovered extraordinary ideas while developing my ability to critically assess their originality, relevance, and potential impact.
+
+### What makes an idea worth spreading?
+
+:::: {.ted-evaluation}
+
+::: {.ted-criterion}
+
+[01]{.ted-step-number}
+
+#### Originality
+
+Does the idea challenge existing narratives or offer a fresh perspective?
+
+:::
+
+::: {.ted-criterion}
+
+[02]{.ted-step-number}
+
+#### Audience Relevance
+
+How does the idea connect with our audience's experiences and aspirations?
+
+:::
+
+::: {.ted-criterion}
+
+[03]{.ted-step-number}
+
+#### Speaker Credibility
+
+How do expertise and lived experience support the central message?
+
+:::
+
+::: {.ted-criterion}
+
+[04]{.ted-step-number}
+
+#### Narrative Clarity
+
+Can the idea be distilled into a compelling throughline and meaningful takeaway?
+
+:::
+
+::::
+
+## Three Speakers. Three Stories.
+
+::: {.ted-magazine-label}
+INDIVIDUAL SPEAKER COACHING · 2024–2026
+:::
+
+Over three years, I personally coached Michael Twining, Madison Paige, and Devin Flanagan, working closely with each speaker to refine their central message, develop their narrative, and prepare their talk for the TEDx stage.
+
+Few experiences compare to watching a speaker step onto the red circle and realizing you know their talk almost by heart.
+
+::::: {.ted-speaker-editorial}
+
+:::: {.ted-editorial-profile}
+
+::: {.ted-speaker-photo .ted-michael}
+![](images/tedx/michael3.JPG)
+:::
+
+::: {.ted-magazine-label}
+2024 · AGRICULTURE & SUSTAINABILITY
+:::
+
+### Michael Twining
+
+**Saving the Planet With Your Food Choices**
+
+Exploring how climate-smart agriculture and informed food choices can contribute to a more sustainable future.
+
+[Watch the TEDx talk ↗](https://www.youtube.com/watch?v=38FWEfvmM94){target="_blank"}
+
+::::
+
+:::: {.ted-editorial-profile}
+
+::: {.ted-speaker-photo .ted-madison}
+![](images/tedx/madison1.jpg)
+:::
+
+::: {.ted-magazine-label}
+2025 · ENTREPRENEURSHIP & IDENTITY
+:::
+
+### Madison Paige
+
+**The Freepreneur: Redefining Success and Identity**
+
+Challenging hustle culture and exploring how entrepreneurs can build successful businesses without sacrificing their identity, freedom, or well-being.
+
+[Watch the TEDx talk ↗](https://www.youtube.com/watch?v=SKq-9VsJkxk){target="_blank"}
+
+::::
+
+:::: {.ted-editorial-profile}
+
+::: {.ted-speaker-photo .ted-devin}
+![](images/tedx/devin.JPG)
+:::
+
+::: {.ted-magazine-label}
+2026 · CURIOSITY & PERSONAL GROWTH
+:::
+
+### Devin Flanagan
+
+**How to Eat an Elephant: Turning Curiosity Into Action**
+
+Drawing on her journey to becoming a hot air balloon pilot, Devin explores how curiosity and intentional action can turn ambitious dreams into achievable goals.
+
+[Watch the TEDx talk ↗](https://www.youtube.com/watch?v=U_wQOhK5EGo){target="_blank"}
+
+::::
+
+:::::
+
+## A Decade of Ideas
+
+::: {.ted-magazine-label}
+DIRECTOR OF SPEAKER ACQUISITION · 2025–2026
+:::
+
+::::: {.ted-director-feature}
+
+:::: {.ted-director-image}
+
+![](images/tedx/dreamteam.JPG)
+
+::::
+
+:::: {.ted-director-copy}
+
+### From coaching speakers to leading a team.
+
+Alongside my co-director, Jozy Kairu, I helped lead speaker acquisition for the tenth annual TEDxGrandCanyonUniversity event.
+
+We expanded the scope of ideas represented on stage, recruited across campus, and guided our team through the complete speaker development process.
+
+:::: {.ted-magazine-numbers}
+
+::: {}
+### 9
+Team members
+:::
+
+::: {}
+### 10th
+Annual event
+:::
+
+::: {}
+### 8
+Featured speakers
+:::
+
+::::
+
+::::
+
+:::::
+
+## The Work Behind the Words
+
+From strategic planning to the final published talk.
+
+:::: {.ted-lifecycle}
+
+::: {.ted-lifecycle-step}
+
+[01]{.ted-step-number}
+
+### Strategy & Team Development
+
+Strategic planning, expansion of speaker categories, team recruitment, training, and mentorship.
+
+:::
+
+::: {.ted-lifecycle-step}
+
+[02]{.ted-step-number}
+
+### Speaker Acquisition & Selection
+
+Oversight of speaker research, outreach, application evaluation, and candidate selection.
+
+:::
+
+::: {.ted-lifecycle-step}
+
+[03]{.ted-step-number}
+
+### Editorial Review & Talk Development
+
+Reviewed all featured talk scripts, challenged assumptions, identified narrative gaps, and provided detailed editorial feedback while preserving each speaker's authentic voice.
+
+:::
+
+::: {.ted-lifecycle-step}
+
+[04]{.ted-step-number}
+
+### Stage Preparation & Execution
+
+Guided talk finalization, memorization, delivery preparation, rehearsals, and event-day coordination.
+
+:::
+
+::: {.ted-lifecycle-step}
+
+[05]{.ted-step-number}
+
+### Post-Event & Publication
+
+Conducted debriefs, identified opportunities for improvement, and supported final talk submissions and publication requirements.
+
+:::
+
+::::
+
+## The People Behind the Ideas
+
+Beyond the talks themselves, what made TEDx particularly meaningful were the relationships, shared curiosity, and collective effort behind every idea brought to the stage.
+
+::: {.ted-magazine-gallery}
+
+![Behind-the-scenes collaboration](images/tedx/team.jpg)
+
+![With Madison Paige](images/tedx/madisonchantelle.jpg)
+
+![Michael Twining on stage](images/tedx/michael.JPG)
+
+![2025 TEDx team](images/tedx/2025speakers.jpg)
+
+![2025 TEDx Speaker Acquisitionteam](images/tedx/team2025.JPG)
+
+:::
+
+::: {.ted-magazine-ending}
+
+## Beyond the Red Circle.
+
+Having a great idea and communicating a great idea are two very different things.
+
+TEDx strengthened my ability to ask meaningful questions, synthesize complex information, challenge ideas constructively, and communicate with intention.
+
+These skills continue to shape how I approach leadership, research, analytics, and business strategy today.
+
+[Explore My Leadership Experience](leadership.qmd){.btn .btn-outline-primary}
+
+:::
+
+::: {.ted-magazine-credit}
+
+The three featured speaker profiles represent my individual coaching responsibilities. My director tenure involved collaborative leadership, editorial oversight, and speaker development across the broader event.
+
+:::

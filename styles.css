@@ -1,0 +1,1929 @@
+
+/* =================================
+   CHANTELLE UFONDU
+   French Blue & Botanical Green
+   ================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --ivory: #FCFBF7;
+  --blue: #B6CDEA;
+  --green: #234A38;
+  --fern: #365F49;
+  --sage: #E4EBDD;
+  --ink: #252E29;
+  --white: #FFFFFF;
+  --border: #D9E2DC;
+}
+
+/* GENERAL */
+
+body {
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--green);
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 2.3rem;
+  margin-top: 55px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+a {
+  color: var(--green);
+}
+
+a:hover {
+  color: var(--fern);
+}
+
+/* NAVIGATION */
+
+.navbar {
+  background-color: var(--green) !important;
+  padding: 16px 24px;
+  border-bottom: none;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  color: var(--white) !important;
+}
+
+.navbar .nav-link {
+  color: var(--white) !important;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  opacity: 0.8;
+}
+
+.navbar .nav-link.active {
+  color: var(--white) !important;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 7px;
+  text-decoration-thickness: 1px;
+}
+
+.navbar #quarto-search,
+.navbar .quarto-navbar-tools a {
+  color: var(--white) !important;
+}
+
+#quarto-search svg {
+  color: var(--white) !important;
+  fill: var(--white) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--blue);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* HOMEPAGE HERO */
+
+.hero-section {
+  padding: 25px 0 20px;
+}
+
+.hero-grid {
+  display: grid;
+  align-items: start !important;
+  --bs-gap: 2rem;
+}
+
+.hero-content {
+  padding: 0;
+  margin: 0;
+  align-self: start !important;
+}
+
+.hero-label {
+  color: var(--fern);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin: 0 0 20px;
+}
+
+.hero-label p {
+  margin: 0;
+}
+
+.hero-section h1 {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.hero-tagline {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--fern);
+  font-size: 25px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.hero-content p {
+  max-width: 620px;
+}
+
+.hero-tagline p {
+  margin: 0;
+}
+
+.hero-content > :first-child {
+  margin-top: 0 !important;
+}
+
+/* PROFILE PHOTOGRAPH */
+
+.hero-photo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: start !important;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 40%;
+  border: 6px solid var(--fern);
+  border-radius: 6px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.hero-photo figure,
+.hero-photo p,
+.hero-photo .quarto-figure {
+  margin: 0 !important;
+  padding: 0;
+}
+
+.hero-photo figcaption {
+  display: none;
+}
+
+/* BUTTONS */
+
+.btn {
+  font-weight: 500;
+  font-size: 14px;
+  padding: 11px 22px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--green);
+  border-color: var(--green);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--fern);
+  border-color: var(--fern);
+  color: var(--white);
+}
+
+.btn-outline-primary {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--blue);
+  border-color: var(--blue);
+  color: var(--green);
+}
+
+/* ANALYTICS PROJECT CARDS */
+
+.project-card {
+  background-color: var(--sage);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 28px;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(35, 74, 56, 0.09);
+}
+
+.project-card h3 {
+  font-size: 25px;
+  margin-top: 0;
+  line-height: 1.3;
+}
+
+.project-card p {
+  font-size: 14px;
+}
+
+.project-card a {
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+/* LEADERSHIP & TEDx */
+
+.experience-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: 6px;
+  padding: 30px;
+  transition: background-color 0.25s ease;
+}
+
+.experience-card:hover {
+  background-color: var(--sage);
+}
+
+.experience-card h3 {
+  font-size: 26px;
+  margin-top: 0;
+}
+
+/* FOOTER */
+
+.nav-footer {
+  background-color: var(--green);
+  color: var(--white);
+  border-top: none;
+  font-size: 13px;
+  margin-top: 65px;
+  padding: 20px;
+}
+
+.nav-footer a {
+  color: var(--blue);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 767px) {
+
+  .hero-section {
+    padding: 20px 0;
+  }
+
+  .hero-grid {
+    --bs-gap: 1.25rem;
+  }
+
+  .hero-section h1 {
+    font-size: 3rem;
+  }
+
+  .hero-tagline {
+    font-size: 22px;
+  }
+
+  .hero-photo {
+    padding: 10px 0;
+  }
+
+  .hero-photo img {
+    max-width: 300px;
+  }
+
+  .project-card,
+  .experience-card {
+    padding: 22px;
+  }
+
+  .navbar {
+    padding: 12px;
+  }
+}
+
+
+/* ABOUT ME PAGE */
+
+.about-intro {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30px;
+  color: var(--fern);
+  line-height: 1.5;
+  margin: 25px 0;
+}
+
+.personal-quote {
+  background-color: var(--sage);
+  border-left: 4px solid var(--fern);
+  padding: 25px 30px;
+  margin: 30px 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-style: italic;
+  color: var(--green);
+  line-height: 1.5;
+}
+
+.personal-quote p {
+  margin: 0;
+}
+
+.interest-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.interest-tag {
+  background-color: var(--sage);
+  color: var(--green);
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.interest-tag p {
+  margin: 0;
+}
+
+.education-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: 6px;
+  padding: 25px;
+}
+
+.education-card h3 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.about-signature {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--fern);
+  font-size: 25px;
+  font-style: italic;
+  margin: 35px 0;
+}
+
+/* ANALYTICS & RESEARCH PAGE */
+
+.analytics-intro {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 28px;
+  color: var(--fern);
+  line-height: 1.5;
+  margin: 25px 0;
+}
+
+.analytics-project {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 30px 0;
+  transition: box-shadow 0.25s ease;
+}
+
+.analytics-project:hover {
+  box-shadow: 0 8px 25px rgba(35, 74, 56, 0.08);
+}
+
+.analytics-project .grid {
+  --bs-gap: 0;
+}
+
+.project-visual {
+  background-color: var(--sage);
+  color: var(--green);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.project-category {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.project-metric {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.project-metric p {
+  margin: 0;
+}
+
+.project-details {
+  padding: 30px;
+}
+
+.project-details h3 {
+  font-size: 30px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.project-details p {
+  font-size: 15px;
+}
+
+.project-details .btn {
+  margin-top: 8px;
+  margin-right: 5px;
+}
+
+@media (max-width: 767px) {
+  .project-visual {
+    padding: 25px 15px;
+  }
+
+  .project-details {
+    padding: 22px;
+  }
+
+  .project-details h3 {
+    font-size: 25px;
+  }
+}
+
+/* ANALYTICAL CASE STUDIES */
+
+.case-meta {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--fern);
+  margin: 25px 0 15px;
+}
+
+.case-metrics {
+  margin: 30px 0;
+  --bs-gap: 1rem;
+}
+
+.case-metric {
+  background-color: var(--sage);
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.case-metric h3 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin: 0 0 10px;
+}
+
+.case-metric p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.case-information {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  padding: 25px;
+  border-radius: 4px;
+  margin: 25px 0;
+}
+
+.case-information p:last-child {
+  margin-bottom: 0;
+}
+
+.finding-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--fern);
+  border-radius: 4px;
+  padding: 25px;
+  margin: 20px 0 30px;
+}
+
+.finding-card p:last-child {
+  margin-bottom: 0;
+}
+
+.recommendation-card {
+  background-color: var(--sage);
+  border-radius: 5px;
+  padding: 25px;
+  margin: 18px 0;
+}
+
+.recommendation-card h3 {
+  font-size: 23px;
+  margin-top: 0;
+}
+
+.recommendation-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* CASE STUDY TABLES */
+
+.finding-card table {
+  width: 100%;
+}
+
+.sidebar nav[role="doc-toc"] a {
+  color: var(--fern);
+}
+
+.sidebar nav[role="doc-toc"] a.active {
+  color: var(--green) !important;
+  border-left-color: var(--green) !important;
+}
+
+
+/* CASE STUDY METRIC REFINEMENTS */
+
+.case-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 135px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.metric-value {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  color: var(--green);
+  line-height: 1.2;
+  white-space: nowrap;
+  margin-bottom: 12px;
+}
+
+.metric-value p,
+.metric-label p {
+  margin: 0;
+}
+
+.metric-label {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* COLLAPSIBLE FINDINGS */
+
+div.callout.callout-note {
+  border: 1px solid var(--border) !important;
+  border-left: 4px solid var(--fern) !important;
+  border-radius: 5px;
+  background-color: var(--white);
+  margin: 16px 0;
+  overflow: hidden;
+}
+
+div.callout.callout-note .callout-header {
+  background-color: var(--sage) !important;
+  color: var(--green);
+  padding: 18px 20px;
+  cursor: pointer;
+  align-items: center;
+}
+
+div.callout.callout-note .callout-title-container {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--green);
+}
+
+div.callout.callout-note .callout-body {
+  padding: 20px 25px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+div.callout.callout-note .callout-header:hover {
+  background-color: #D9E4D4 !important;
+}
+
+/* TABLE OF CONTENTS */
+
+#TOC a {
+  color: var(--ink) !important;
+  font-size: 13px;
+}
+
+#TOC a.active {
+  color: var(--green) !important;
+  border-left-color: var(--green) !important;
+  font-weight: 600;
+}
+
+#TOC a:hover {
+  color: var(--fern) !important;
+}
+.metric-value,
+.metric-value p {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 500;
+  color: var(--green);
+  line-height: 1.2;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.metric-value {
+  margin-bottom: 12px;
+}
+
+.metric-label,
+.metric-label p {
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* INDEPENDENT PROJECT CONTRIBUTIONS */
+
+.independent-card {
+  background-color: var(--sage);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--fern);
+  border-radius: 4px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.independent-card h3,
+.case-information h3 {
+  font-size: 23px;
+  margin-top: 0;
+}
+
+.independent-card ul,
+.case-information ul {
+  padding-left: 20px;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+
+/* NORTHLOOP METRIC CARDS */
+
+.northloop-metrics {
+  margin: 32px 0;
+  --bs-gap: 1rem;
+}
+
+.nl-metric {
+  background: var(--sage);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 25px 12px;
+  text-align: center;
+  color: var(--green);
+  font-size: 13px;
+  transition: transform 0.25s ease;
+}
+
+.nl-metric:hover {
+  transform: translateY(-4px);
+}
+
+.nl-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.nl-number,
+.nl-number p {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  white-space: nowrap;
+}
+
+.nl-featured {
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+}
+
+.nl-featured .nl-label {
+  color: var(--sage);
+}
+
+
+/* =========================================
+   SUSTAINABILITY CASE STUDY
+   ========================================= */
+
+/* INTRODUCTION */
+
+.sus-intro {
+  background: var(--green);
+  color: var(--white);
+  padding: clamp(30px, 5vw, 65px);
+  border-radius: 8px;
+  margin: 25px 0 45px;
+}
+
+.sus-intro h2 {
+  color: var(--white);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  border: none;
+  max-width: 850px;
+  margin: 20px 0;
+}
+
+.sus-intro p {
+  color: var(--white);
+  max-width: 800px;
+  line-height: 1.8;
+}
+
+.sus-intro p:first-child {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  font-weight: 600;
+  color: var(--sage);
+}
+
+
+/* LEADERSHIP EVOLUTION */
+
+.sus-evolution {
+  margin: 30px 0 50px;
+  gap: 20px;
+}
+
+.sus-role {
+  background: var(--sage);
+  color: var(--ink);
+  padding: 24px;
+  border-radius: 8px;
+  height: 100%;
+  min-width: 0;
+}
+
+.sus-role h3 {
+  margin-top: 0;
+  color: var(--green);
+  font-size: 2rem;
+}
+
+.sus-role p {
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.sus-role strong {
+  color: var(--green);
+}
+
+.sus-role-middle {
+  background: var(--blue);
+}
+
+.sus-role.sus-executive {
+  background: var(--green);
+  color: var(--white);
+}
+
+.sus-role.sus-executive h3,
+.sus-role.sus-executive p,
+.sus-role.sus-executive strong {
+  color: var(--white);
+}
+
+
+/* CAMPAIGN LABELS */
+
+.sus-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: var(--fern);
+  margin: 10px 0 20px;
+}
+
+
+/* SHARED IMAGE CONSTRAINTS */
+
+.sus-campaign,
+.sus-poster-grid,
+.sus-sticker-grid,
+.sus-editorial,
+.sus-photo-feature,
+.sus-action-gallery {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.sus-campaign > *,
+.sus-poster-grid > *,
+.sus-sticker-grid > *,
+.sus-editorial > *,
+.sus-photo-feature > *,
+.sus-action-gallery > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sus-campaign img,
+.sus-poster-grid img,
+.sus-sticker-grid img,
+.sus-editorial img,
+.sus-photo-feature img,
+.sus-action-gallery img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.sus-campaign figure,
+.sus-poster-grid figure,
+.sus-sticker-grid figure,
+.sus-editorial figure,
+.sus-photo-feature figure,
+.sus-action-gallery figure {
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+
+/* CAMPAIGN POSTERS */
+
+.sus-poster-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 680px;
+  margin: 30px auto;
+}
+
+.sus-poster-grid img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+}
+
+
+/* STICKER & MERCHANDISE GALLERIES */
+
+.sus-sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.sus-sticker-grid.sus-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sus-sticker-grid > * {
+  background: #F3F3EB;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 0;
+}
+
+.sus-sticker-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  max-height: 200px;
+  object-fit: contain;
+  transition: transform .25s ease;
+}
+
+.sus-sticker-grid img:hover {
+  transform: scale(1.04);
+}
+
+
+/* CAMPAIGN LAYOUTS */
+
+.sus-campaign {
+  align-items: center;
+  --bs-gap: 24px;
+  margin: 30px 0;
+}
+
+.sus-campaign > div {
+  min-width: 0;
+}
+
+.sus-campaign img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+
+/* FEATURED TEAM PHOTOGRAPH */
+
+.sus-photo-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  background: var(--sage);
+  padding: 24px;
+  border-radius: 8px;
+  margin: 35px 0 45px;
+}
+
+.sus-photo-feature > p {
+  margin: 0;
+}
+
+.sus-photo-feature img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.sus-photo-story {
+  min-width: 0;
+}
+
+.sus-photo-story h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.9rem;
+  color: var(--green);
+  margin: 12px 0;
+}
+
+.sus-photo-story p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.sus-photo-story img {
+  width: 100%;
+  max-height: 190px;
+  object-fit: cover;
+  margin-top: 16px;
+}
+
+
+/* EDITORIAL FEATURE */
+
+.sus-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  background: #F3F3EB;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 30px 0 45px;
+}
+
+.sus-editorial-image,
+.sus-editorial-text {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sus-editorial-image img {
+  width: 100%;
+  max-height: 540px;
+  object-fit: contain;
+}
+
+.sus-editorial-text h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.6rem;
+  color: var(--green);
+  margin-top: 0;
+}
+
+.sus-editorial-text p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.sus-editorial-text .sus-sticker-grid img {
+  max-height: 125px;
+}
+
+
+/* SUSTAINABILITY IN ACTION */
+
+.sus-action-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0 45px;
+}
+
+.sus-action-gallery > * {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.sus-action-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 5px;
+  transition: filter .25s ease;
+}
+
+.sus-action-gallery img:hover {
+  filter: brightness(.92);
+}
+
+
+/* EXECUTIVE LEADERSHIP */
+
+.sus-executive-feature {
+  background: var(--sage);
+  border-radius: 8px;
+  padding: clamp(25px, 4vw, 50px);
+  margin: 30px 0 45px;
+  color: var(--ink);
+}
+
+.sus-executive-feature h3 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: var(--green);
+  margin: 15px 0 25px;
+}
+
+.sus-executive-feature p {
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+.sus-responsibilities {
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.sus-responsibilities > div {
+  background: var(--ivory);
+  padding: 22px;
+  border-radius: 6px;
+  border-top: 3px solid var(--fern);
+  min-width: 0;
+}
+
+.sus-responsibilities strong {
+  color: var(--green);
+}
+
+
+/* CREATIVE CREDITS */
+
+.sus-credit {
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: .85rem;
+  color: #657268;
+  line-height: 1.7;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .sus-photo-feature,
+  .sus-editorial {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .sus-sticker-grid,
+  .sus-action-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .sus-poster-grid {
+    gap: 12px;
+  }
+
+  .sus-sticker-grid > * {
+    padding: 8px;
+  }
+
+  .sus-role {
+    padding: 22px;
+  }
+
+  .sus-evolution {
+    gap: 16px;
+  }
+
+  .sus-editorial-image img {
+    max-height: 440px;
+  }
+
+  .sus-photo-feature img {
+    max-height: 350px;
+  }
+}
+
+/* =========================================
+   TEDx — EDITORIAL FEATURE
+   ========================================= */
+
+:root {
+  --ted-red: #B42B22;
+}
+
+
+/* PAGE TITLE */
+
+body:has(.ted-magazine-hero) #title-block-header {
+  display: none;
+}
+
+body:has(.ted-magazine-hero) main h2 {
+  margin-top: 42px;
+}
+
+
+/* EDITORIAL OPENING */
+
+.ted-magazine-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 45px;
+  padding: 15px 0 30px;
+  margin: 25px 0 35px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ted-hero-copy,
+.ted-hero-image {
+  min-width: 0;
+}
+
+.ted-magazine-hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  color: var(--green);
+  line-height: 1.12;
+  margin: 18px 0 20px;
+}
+
+.ted-magazine-hero .ted-hero-copy h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.3;
+  margin: 28px 0 15px;
+  padding: 0;
+  border: none;
+}
+
+.ted-hero-copy p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ted-hero-copy > p:first-of-type {
+  font-size: 17px;
+  color: var(--fern);
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--ted-red);
+}
+
+.ted-hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  border-radius: 4px;
+  margin: 0 auto;
+}
+
+.ted-hero-image figcaption {
+  display: none;
+}
+
+
+/* SECTION LABELS */
+
+.ted-magazine-label {
+  color: var(--ted-red);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
+  margin: 12px 0 18px;
+}
+
+.ted-magazine-label p {
+  margin: 0;
+}
+
+
+/* SPEAKER EVALUATION */
+
+.ted-evaluation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 32px;
+  margin: 25px 0 35px;
+}
+
+.ted-criterion {
+  min-width: 0;
+  padding: 15px 0 5px;
+  border-top: 1px solid var(--ted-red);
+}
+
+.ted-step-number {
+  display: inline-block;
+  color: var(--ted-red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.ted-criterion h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--green);
+  font-size: 1.4rem;
+  margin: 5px 0 10px;
+}
+
+.ted-criterion p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+
+/* INDIVIDUAL SPEAKER PROFILES */
+
+.ted-speaker-editorial {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+  margin: 30px 0 40px;
+}
+
+.ted-editorial-profile {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ted-speaker-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 2px solid var(--ted-red);
+  border-radius: 4px;
+  background: #111;
+  box-sizing: border-box;
+}
+
+.ted-speaker-photo p,
+.ted-speaker-photo figure,
+.ted-speaker-photo .quarto-figure,
+.ted-speaker-photo a {
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0;
+}
+
+.ted-speaker-photo a {
+  display: block;
+}
+
+.ted-speaker-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+
+
+/* INDIVIDUAL PHOTO CROPS */
+
+.ted-michael img {
+  object-position: center 55%;
+  transform: scale(1.12);
+  transform-origin: 50% 55%;
+}
+
+.ted-madison img {
+  object-position: center;
+  transform: scale(1.9);
+  transform-origin: 37% 70%;
+}
+
+.ted-devin img {
+  object-position: center 55%;
+  transform: scale(1.12);
+  transform-origin: 50% 60%;
+}
+
+
+/* SPEAKER PROFILE TEXT */
+
+.ted-editorial-profile h3 {
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+  line-height: 1.25;
+  margin: 5px 0 12px;
+}
+
+.ted-editorial-profile p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ted-editorial-profile .ted-magazine-label {
+  font-size: 10px;
+  letter-spacing: 1px;
+  min-height: 32px;
+  margin: 18px 0 5px;
+}
+
+.ted-editorial-profile strong {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.ted-editorial-profile > p:last-child {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.ted-editorial-profile a {
+  color: var(--ted-red);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+
+/* DIRECTOR FEATURE */
+
+.ted-director-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 30px;
+  margin: 25px 0 40px;
+}
+
+.ted-director-image,
+.ted-director-copy {
+  min-width: 0;
+}
+
+.ted-director-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.ted-director-copy h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.3;
+  margin: 0 0 18px;
+}
+
+.ted-director-copy p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* LEADERSHIP METRICS */
+
+.ted-magazine-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  text-align: center;
+  padding: 20px 0 5px;
+  margin: 22px 0 0;
+  border-top: 1px solid var(--border);
+}
+
+.ted-magazine-numbers h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: var(--green);
+  margin: 0 0 8px;
+}
+
+.ted-magazine-numbers p {
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+/* SPEAKER DEVELOPMENT LIFECYCLE */
+
+.ted-lifecycle {
+  position: relative;
+  margin: 25px 0 40px 20px;
+  border-left: 1px solid var(--border);
+}
+
+.ted-lifecycle-step {
+  position: relative;
+  padding: 0 0 24px 40px;
+}
+
+.ted-lifecycle-step:last-child {
+  padding-bottom: 0;
+}
+
+.ted-lifecycle-step .ted-step-number {
+  position: absolute;
+  top: 0;
+  left: -19px;
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ivory);
+  border: 1px solid var(--ted-red);
+  border-radius: 50%;
+  letter-spacing: 0;
+}
+
+.ted-lifecycle-step h3 {
+  font-size: 1.45rem;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.ted-lifecycle-step p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* BEHIND-THE-SCENES GALLERY */
+
+.ted-magazine-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px 16px;
+  margin: 28px 0 40px;
+}
+
+.ted-magazine-gallery > * {
+  grid-column: span 2;
+  min-width: 0;
+  margin: 0;
+}
+
+.ted-magazine-gallery > :first-child,
+.ted-magazine-gallery > :nth-child(2) {
+  grid-column: span 3;
+}
+
+.ted-magazine-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.ted-magazine-gallery figcaption {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #657268;
+  text-align: left;
+  margin: 8px 0 0;
+}
+
+
+/* SHARED IMAGE CONSTRAINTS */
+
+.ted-magazine-hero figure,
+.ted-director-feature figure,
+.ted-magazine-gallery figure,
+.ted-editorial-profile figure,
+.ted-magazine-hero .quarto-figure,
+.ted-director-feature .quarto-figure,
+.ted-magazine-gallery .quarto-figure {
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.ted-magazine-hero img,
+.ted-director-feature img,
+.ted-magazine-gallery img,
+.ted-editorial-profile img {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* CLOSING REFLECTION */
+
+.ted-magazine-ending {
+  max-width: 780px;
+  margin: 35px auto 25px;
+  padding: 25px 0 10px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+body:has(.ted-magazine-hero) .ted-magazine-ending h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  border: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.ted-magazine-ending p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ted-magazine-ending .btn {
+  margin: 15px auto 0;
+}
+
+.ted-magazine-credit {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #657268;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .ted-magazine-hero,
+  .ted-director-feature,
+  .ted-speaker-editorial {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .ted-magazine-hero {
+    padding: 10px 0 25px;
+  }
+
+  .ted-magazine-hero h1 {
+    font-size: clamp(2.6rem, 9vw, 3.5rem);
+  }
+
+  .ted-hero-image img {
+    max-height: 420px;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .ted-evaluation {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .ted-editorial-profile {
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .ted-speaker-photo {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .ted-magazine-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .ted-magazine-gallery > *,
+  .ted-magazine-gallery > :first-child,
+  .ted-magazine-gallery > :nth-child(2) {
+    grid-column: span 1;
+  }
+
+  .ted-magazine-gallery > :last-child {
+    grid-column: span 2;
+  }
+
+  .ted-magazine-numbers h3 {
+    font-size: 2rem;
+  }
+
+  .ted-lifecycle-step {
+    padding-left: 32px;
+  }
+
+  .ted-lifecycle-step h3 {
+    font-size: 1.25rem;
+  }
+
+  .ted-magazine-ending {
+    padding: 20px 5px;
+  }
+}
+
+/* Remove automatic heading anchor icons on TEDx page */
+
+body:has(.ted-magazine-hero) .anchorjs-link {
+  display: none !important;
+}
+/* TEDx gallery alignment fix */
+
+.ted-magazine-gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Adjust the portrait of Madison and Chantelle */
+
+.ted-magazine-gallery img[src*="madisonchantelle"] {
+  object-position: center 48%;
+}
+
+/* Consistent caption styling */
+
+.ted-magazine-gallery figcaption {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #657268;
+}
+
+/* =========================================
+   LEADERSHIP & COMMUNITY
+   ========================================= */
+
+.leadership-impact {
+  background: #E4EBDD;
+  border-radius: 6px;
+  padding: 30px;
+  margin: 25px 0 40px;
+}
+
+.leadership-impact > p:first-child,
+.leadership-feature-label {
+  color: #365F49;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.leadership-impact p {
+  line-height: 1.8;
+}
+
+.leadership-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: center;
+  padding: 25px 0 15px;
+  margin-top: 20px;
+  border-top: 1px solid #C5D3C5;
+}
+
+.leadership-metric-value {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: #234A38;
+  line-height: 1.2;
+}
+
+.leadership-metrics p {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.leadership-note {
+  font-size: 11px;
+  color: #657268;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.leadership-experiences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin: 25px 0 45px;
+}
+
+.leadership-feature-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.leadership-feature-image {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.leadership-feature-image p,
+.leadership-feature-image figure,
+.leadership-feature-image .quarto-figure {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.leadership-feature-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.leadership-feature-label {
+  margin-top: 20px;
+}
+
+.leadership-feature-label p {
+  margin-bottom: 0;
+}
+
+.leadership-feature-card h3 {
+  font-size: 1.7rem;
+  line-height: 1.3;
+  margin: 10px 0 15px;
+}
+
+.leadership-feature-card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.leadership-feature-card > p:last-child {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+@media (max-width: 768px) {
+
+  .leadership-experiences {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .leadership-impact {
+    padding: 20px;
+  }
+
+  .leadership-metrics {
+    gap: 10px;
+  }
+
+  .leadership-metrics p {
+    font-size: 11px;
+  }
+
+  .leadership-metric-value {
+    font-size: 2rem;
+  }
+}
+/* Leadership photograph adjustments */
+
+.leadership-feature-image img[src*="team2026"] {
+  object-position: center top;
+}
+.leadership-feature-image img[src*="cutephoto"] {
+  object-fit: contain;
+  object-position: center;
+  background: #E4EBDD;
+}
+.leadership-feature-image,
+.leadership-feature-image img {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+}
+
+.leadership-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leadership-feature-image {
+  aspect-ratio: 1 / 1;
+  background: transparent;
+}
+
+.leadership-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leadership-feature-image img[src*="cutephoto"] {
+  object-fit: cover;
+  object-position: center 30%;
+}
+/* =========================================
+   GREEN WEEK VIDEO
+   ========================================= */
+
+.sus-video-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 25px auto 40px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #000;
+}
+
+.sus-video-container video {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  border-radius: 6px;
+}

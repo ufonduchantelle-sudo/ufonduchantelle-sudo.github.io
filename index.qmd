@@ -1,0 +1,105 @@
+---
+title: ""
+page-layout: full
+---
+
+::::: {.hero-section}
+
+:::: {.grid .hero-grid}
+
+::: {.g-col-12 .g-col-md-7 .hero-content}
+
+::: {.hero-label}
+
+BUSINESS · ANALYTICS · STRATEGY
+
+:::
+
+# Chantelle Ufondu.
+
+::: {.hero-tagline}
+
+Curiously navigating a multidimensional world.
+
+:::
+
+I'm a Master of Science in Business Analytics candidate at Pepperdine University with a background in business management, market research, and organizational leadership.
+
+Driven by curiosity and a commitment to continuous learning, I enjoy exploring complex challenges, uncovering meaningful insights, and turning ideas into action.
+
+[Explore My Work](analytics.qmd){.btn .btn-primary}
+[View Resume](resume.qmd){.btn .btn-outline-primary}
+
+:::
+
+::: {.g-col-12 .g-col-md-5 .hero-photo}
+
+![Chantelle Ufondu](images/Headshot.jpg){.profile-photo}
+
+:::
+
+::::
+
+:::::
+
+## Selected Work
+
+Exploring real-world challenges through research, data, and technology.
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+
+### NYC Citi Bike
+
+**Mobility & Operational Analytics**
+
+Exploring rider behavior, demand patterns, and operational challenges across 982K+ bike-sharing trips.
+
+[Explore Case Study](projects/citibike.qmd)
+
+[Live Dashboard](https://nyccitibike-explorer.streamlit.app)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+
+### Los Angeles 311
+
+**Municipal Service Analytics**
+
+Investigating operational efficiency, service equity, and geographic demand across 423K+ service requests.
+
+[Explore Case Study](projects/la311.qmd)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+
+### North Loop
+
+**People & Workforce Analytics**
+
+Investigating employee attrition and potential organizational risk factors through predictive modeling.
+
+[Explore Case Study](projects/northloop.qmd)
+
+:::
+
+::::
+
+[View All Projects](analytics.qmd){.btn .btn-outline-primary}
+
+## Beyond Analytics
+
+My professional journey extends beyond data. I value leadership, collaboration, community engagement, and creating opportunities for meaningful ideas to thrive.
+
+::: {.experience-card}
+
+### Leadership & Community
+
+From overseeing student government initiatives to developing TEDx speakers, my leadership experiences have shaped how I approach strategy, collaboration, project management, and meaningful community engagement.
+
+[Explore My Leadership Journey](leadership.qmd)
+
+:::
