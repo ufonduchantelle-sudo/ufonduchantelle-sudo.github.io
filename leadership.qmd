@@ -11,40 +11,90 @@ LEADERSHIP · SERVICE · COMMUNITY
 
 ## Leadership with intention.
 
-Beyond analytics, my experiences in student leadership have shaped how I approach collaboration, problem-solving, and community engagement.
+My experiences in student leadership have shaped how I approach collaboration, problem-solving, and community engagement.
 
-I am passionate about bringing people and ideas together, creating meaningful experiences, and translating a shared vision into action.
-
-:::
-
-## Selected Initiatives
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6 .leadership-card}
-
-![](images/sustainability/cutephoto.jpg){.leadership-cover width=75%}
-
-### ASGCU | Sustainability
-
-**Student Engagement · Creative Strategy · Sustainability**
-
-From campus-wide sustainability campaigns to creative storytelling, my experience with ASGCU allowed me to combine strategic planning, student engagement, and creative direction to make sustainability more accessible and meaningful.
-
-[Explore Sustainability Initiatives](projects/sustainability.qmd){.btn .btn-outline-success}
+I believe in bringing people and ideas together, developing others, and translating a shared vision into meaningful action.
 
 :::
 
-::: {.g-col-12 .g-col-md-6 .leadership-card}
+## Leadership in Action
 
-### TEDx | Ideas Worth Spreading
+::: {.leadership-impact}
 
-**Speaker Development · Team Leadership · Storytelling**
+SECRETARY OF STUDENT INITIATIVES · 2025–2026
 
-My experience with TEDx has strengthened my appreciation for storytelling, the power of ideas, and the work that goes into bringing those ideas to life.
+As an executive leader within ASGCU, I oversaw three departments — Sustainability, First Generation, and Freshman Class Council — guiding strategic planning, director development, and campus-wide initiatives.
 
-[Explore My TEDx Journey](tedx.qmd){.btn .btn-outline-success}
+:::: {.leadership-metrics}
 
+::: {}
+[6,443]{.leadership-metric-value}
+
+Recorded event attendances
+:::
+
+::: {}
+[41]{.leadership-metric-value}
+
+Events & initiatives
+:::
+
+::: {}
+[3]{.leadership-metric-value}
+
+Departments overseen
+:::
+
+::::
+
+::: {.leadership-note}
+Collective impact of the ASGCU Initiatives Branch, 2025–2026. Attendance includes collaborative events and may include repeat attendees.
 :::
 
 :::
+
+## Selected Leadership Experiences
+
+::::: {.leadership-experiences}
+
+:::: {.leadership-feature-card}
+
+::: {.leadership-feature-image}
+![](images/sustainability/cutephoto.jpg)
+:::
+
+::: {.leadership-feature-label}
+ASGCU · 2023–2026
+:::
+
+### Making Sustainability Meaningful
+
+**Executive Leadership · Creative Strategy · Student Engagement**
+
+From developing campus-wide sustainability campaigns to overseeing multiple departments, my ASGCU journey reflects three years of creative problem-solving, team development, and community-centered leadership.
+
+[Explore My ASGCU Journey](projects/sustainability.qmd){.btn .btn-outline-primary}
+
+::::
+
+:::: {.leadership-feature-card}
+
+::: {.leadership-feature-image}
+![](images/tedx/team2026.JPEG)
+:::
+
+::: {.leadership-feature-label}
+TEDx · 2023–2026
+:::
+
+### Behind the Red Circle
+
+**Speaker Development · Editorial Strategy · Team Leadership**
+
+From researching and personally coaching speakers to co-leading speaker acquisition for the tenth annual event, my TEDx experience combined curiosity, critical thinking, storytelling, and collaborative leadership.
+
+[Explore My TEDx Journey](tedx.qmd){.btn .btn-outline-primary}
+
+::::
+
+:::::

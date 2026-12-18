@@ -1182,55 +1182,83 @@ div.callout.callout-note .callout-header:hover {
   }
 }
 
-
-
-
 /* =========================================
-   TEDx — CLEAN EDITORIAL
+   TEDx — EDITORIAL FEATURE
    ========================================= */
 
 :root {
   --ted-red: #B42B22;
 }
 
-/* HIDE DUPLICATE PAGE TITLE */
+
+/* PAGE TITLE */
 
 body:has(.ted-magazine-hero) #title-block-header {
   display: none;
 }
 
+body:has(.ted-magazine-hero) main h2 {
+  margin-top: 42px;
+}
 
-/* OPENING — NO BLACK BOX */
+
+/* EDITORIAL OPENING */
 
 .ted-magazine-hero {
-  background: transparent;
-  color: var(--ink);
-  padding: 10px 0 0;
-  text-align: left;
-  margin: 25px 0 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 45px;
+  padding: 15px 0 30px;
+  margin: 25px 0 35px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ted-hero-copy,
+.ted-hero-image {
+  min-width: 0;
 }
 
 .ted-magazine-hero h1 {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: clamp(2.8rem, 5vw, 4.5rem);
   color: var(--green);
-  line-height: 1.15;
-  margin: 15px 0;
+  line-height: 1.12;
+  margin: 18px 0 20px;
+}
+
+.ted-magazine-hero .ted-hero-copy h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.3;
+  margin: 28px 0 15px;
+  padding: 0;
   border: none;
 }
 
-.ted-magazine-hero > p {
-  font-size: 18px;
-  color: var(--fern);
+.ted-hero-copy p {
+  font-size: 15px;
+  line-height: 1.8;
 }
 
-.ted-magazine-hero img {
+.ted-hero-copy > p:first-of-type {
+  font-size: 17px;
+  color: var(--fern);
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--ted-red);
+}
+
+.ted-hero-image img {
   display: block;
   width: 100%;
-  max-height: 420px;
+  height: auto;
+  max-height: 560px;
   object-fit: contain;
-  margin: 25px auto 0;
   border-radius: 4px;
+  margin: 0 auto;
+}
+
+.ted-hero-image figcaption {
+  display: none;
 }
 
 
@@ -1241,37 +1269,12 @@ body:has(.ted-magazine-hero) #title-block-header {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  margin: 12px 0;
+  line-height: 1.5;
+  margin: 12px 0 18px;
 }
 
 .ted-magazine-label p {
   margin: 0;
-}
-
-
-/* EDITORIAL TEXT */
-
-.ted-magazine-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  gap: 35px;
-  align-items: start;
-  margin: 35px 0 45px;
-}
-
-.ted-magazine-intro > * {
-  min-width: 0;
-}
-
-.ted-magazine-headline h2 {
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
-  line-height: 1.25;
-  border: none;
-  margin: 0 0 15px;
-}
-
-.ted-magazine-copy p {
-  line-height: 1.8;
 }
 
 
@@ -1280,37 +1283,46 @@ body:has(.ted-magazine-hero) #title-block-header {
 .ted-evaluation {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px 30px;
-  margin: 25px 0 40px;
+  gap: 24px 32px;
+  margin: 25px 0 35px;
 }
 
-.ted-evaluation > div {
-  border-top: 1px solid var(--ted-red);
-  padding-top: 15px;
+.ted-criterion {
   min-width: 0;
+  padding: 15px 0 5px;
+  border-top: 1px solid var(--ted-red);
 }
 
-.ted-evaluation h4 {
+.ted-step-number {
+  display: inline-block;
+  color: var(--ted-red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.ted-criterion h4 {
   font-family: 'Playfair Display', Georgia, serif;
   color: var(--green);
-  font-size: 1.3rem;
-  margin: 0 0 10px;
+  font-size: 1.4rem;
+  margin: 5px 0 10px;
 }
 
-.ted-evaluation p {
+.ted-criterion p {
   font-size: 14px;
   line-height: 1.7;
+  margin-bottom: 8px;
 }
 
 
-/* THREE SPEAKER PROFILES */
+/* INDIVIDUAL SPEAKER PROFILES */
 
 .ted-speaker-editorial {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: start;
-  gap: 25px;
-  margin: 30px 0 50px;
+  align-items: stretch;
+  gap: 24px;
+  margin: 30px 0 40px;
 }
 
 .ted-editorial-profile {
@@ -1319,22 +1331,70 @@ body:has(.ted-magazine-hero) #title-block-header {
   flex-direction: column;
 }
 
-.ted-editorial-profile img {
-  display: block;
+.ted-speaker-photo {
+  position: relative;
   width: 100%;
-  height: 260px;
-  object-fit: cover;
-  object-position: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
   border: 2px solid var(--ted-red);
   border-radius: 4px;
+  background: #111;
   box-sizing: border-box;
 }
 
-.ted-editorial-profile h3 {
-  font-size: 1.65rem;
-  line-height: 1.25;
-  margin: 8px 0 12px;
+.ted-speaker-photo p,
+.ted-speaker-photo figure,
+.ted-speaker-photo .quarto-figure,
+.ted-speaker-photo a {
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0;
+}
+
+.ted-speaker-photo a {
+  display: block;
+}
+
+.ted-speaker-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
   border: none;
+  border-radius: 0;
+}
+
+
+/* INDIVIDUAL PHOTO CROPS */
+
+.ted-michael img {
+  object-position: center 55%;
+  transform: scale(1.12);
+  transform-origin: 50% 55%;
+}
+
+.ted-madison img {
+  object-position: center;
+  transform: scale(1.9);
+  transform-origin: 37% 70%;
+}
+
+.ted-devin img {
+  object-position: center 55%;
+  transform: scale(1.12);
+  transform-origin: 50% 60%;
+}
+
+
+/* SPEAKER PROFILE TEXT */
+
+.ted-editorial-profile h3 {
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+  line-height: 1.25;
+  margin: 5px 0 12px;
 }
 
 .ted-editorial-profile p {
@@ -1346,7 +1406,17 @@ body:has(.ted-magazine-hero) #title-block-header {
   font-size: 10px;
   letter-spacing: 1px;
   min-height: 32px;
-  margin: 15px 0 0;
+  margin: 18px 0 5px;
+}
+
+.ted-editorial-profile strong {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.ted-editorial-profile > p:last-child {
+  margin-top: auto;
+  padding-top: 10px;
 }
 
 .ted-editorial-profile a {
@@ -1358,19 +1428,37 @@ body:has(.ted-magazine-hero) #title-block-header {
 }
 
 
-/* DIRECTOR PHOTOGRAPH */
+/* DIRECTOR FEATURE */
 
-.ted-magazine-feature {
-  margin: 30px 0;
+.ted-director-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 30px;
+  margin: 25px 0 40px;
 }
 
-.ted-magazine-feature img {
+.ted-director-image,
+.ted-director-copy {
+  min-width: 0;
+}
+
+.ted-director-image img {
   display: block;
   width: 100%;
-  max-height: 400px;
-  object-fit: contain;
-  margin: auto;
+  height: auto;
   border-radius: 4px;
+}
+
+.ted-director-copy h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.3;
+  margin: 0 0 18px;
+}
+
+.ted-director-copy p {
+  font-size: 14px;
+  line-height: 1.8;
 }
 
 
@@ -1379,23 +1467,68 @@ body:has(.ted-magazine-hero) #title-block-header {
 .ted-magazine-numbers {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 10px;
   text-align: center;
-  padding: 25px 0;
-  margin: 25px 0 40px;
+  padding: 20px 0 5px;
+  margin: 22px 0 0;
   border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
 }
 
 .ted-magazine-numbers h3 {
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
   color: var(--green);
-  border: none;
-  margin: 0 0 10px;
+  margin: 0 0 8px;
 }
 
 .ted-magazine-numbers p {
-  font-size: 13px;
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+/* SPEAKER DEVELOPMENT LIFECYCLE */
+
+.ted-lifecycle {
+  position: relative;
+  margin: 25px 0 40px 20px;
+  border-left: 1px solid var(--border);
+}
+
+.ted-lifecycle-step {
+  position: relative;
+  padding: 0 0 24px 40px;
+}
+
+.ted-lifecycle-step:last-child {
+  padding-bottom: 0;
+}
+
+.ted-lifecycle-step .ted-step-number {
+  position: absolute;
+  top: 0;
+  left: -19px;
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ivory);
+  border: 1px solid var(--ted-red);
+  border-radius: 50%;
+  letter-spacing: 0;
+}
+
+.ted-lifecycle-step h3 {
+  font-size: 1.45rem;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.ted-lifecycle-step p {
+  font-size: 14px;
+  line-height: 1.7;
   margin: 0;
 }
 
@@ -1405,8 +1538,9 @@ body:has(.ted-magazine-hero) #title-block-header {
 .ted-magazine-gallery {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 14px;
-  margin: 30px 0 45px;
+  align-items: start;
+  gap: 20px 16px;
+  margin: 28px 0 40px;
 }
 
 .ted-magazine-gallery > * {
@@ -1423,25 +1557,35 @@ body:has(.ted-magazine-hero) #title-block-header {
 .ted-magazine-gallery img {
   display: block;
   width: 100%;
-  height: 230px;
-  object-fit: cover;
+  height: auto;
   border-radius: 4px;
+}
+
+.ted-magazine-gallery figcaption {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #657268;
+  text-align: left;
+  margin: 8px 0 0;
 }
 
 
 /* SHARED IMAGE CONSTRAINTS */
 
 .ted-magazine-hero figure,
-.ted-magazine-feature figure,
+.ted-director-feature figure,
 .ted-magazine-gallery figure,
-.ted-editorial-profile figure {
+.ted-editorial-profile figure,
+.ted-magazine-hero .quarto-figure,
+.ted-director-feature .quarto-figure,
+.ted-magazine-gallery .quarto-figure {
   max-width: 100%;
   min-width: 0;
   margin: 0;
 }
 
 .ted-magazine-hero img,
-.ted-magazine-feature img,
+.ted-director-feature img,
 .ted-magazine-gallery img,
 .ted-editorial-profile img {
   max-width: 100%;
@@ -1452,41 +1596,62 @@ body:has(.ted-magazine-hero) #title-block-header {
 /* CLOSING REFLECTION */
 
 .ted-magazine-ending {
-  max-width: 800px;
-  margin: 45px auto;
-  padding: 20px 0;
+  max-width: 780px;
+  margin: 35px auto 25px;
+  padding: 25px 0 10px;
   text-align: center;
   border-top: 1px solid var(--border);
 }
 
-.ted-magazine-ending h2 {
+body:has(.ted-magazine-hero) .ted-magazine-ending h2 {
   font-size: clamp(2rem, 4vw, 3rem);
   border: none;
-  margin: 20px 0;
+  margin: 0 0 20px;
+  padding: 0;
 }
 
 .ted-magazine-ending p {
+  font-size: 15px;
   line-height: 1.8;
+}
+
+.ted-magazine-ending .btn {
+  margin: 15px auto 0;
 }
 
 .ted-magazine-credit {
   font-size: 12px;
   line-height: 1.7;
   color: #657268;
-  margin-top: 35px;
-  padding-top: 20px;
+  margin-top: 25px;
+  padding-top: 18px;
   border-top: 1px solid var(--border);
 }
 
 
-/* MOBILE */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 768px) {
 
-  .ted-magazine-intro,
+  .ted-magazine-hero,
+  .ted-director-feature,
   .ted-speaker-editorial {
     grid-template-columns: minmax(0, 1fr);
     gap: 25px;
+  }
+
+  .ted-magazine-hero {
+    padding: 10px 0 25px;
+  }
+
+  .ted-magazine-hero h1 {
+    font-size: clamp(2.6rem, 9vw, 3.5rem);
+  }
+
+  .ted-hero-image img {
+    max-height: 420px;
+    width: auto;
+    max-width: 100%;
   }
 
   .ted-evaluation {
@@ -1494,14 +1659,19 @@ body:has(.ted-magazine-hero) #title-block-header {
     gap: 15px;
   }
 
-  .ted-editorial-profile img {
-    height: auto;
-    max-height: 350px;
-    object-fit: contain;
+  .ted-editorial-profile {
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .ted-speaker-photo {
+    max-width: 480px;
+    margin: 0 auto;
   }
 
   .ted-magazine-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
   }
 
   .ted-magazine-gallery > *,
@@ -1510,20 +1680,250 @@ body:has(.ted-magazine-hero) #title-block-header {
     grid-column: span 1;
   }
 
-  .ted-magazine-gallery img {
-    height: 180px;
-  }
-
-  .ted-magazine-hero img {
-    max-height: 300px;
+  .ted-magazine-gallery > :last-child {
+    grid-column: span 2;
   }
 
   .ted-magazine-numbers h3 {
     font-size: 2rem;
   }
+
+  .ted-lifecycle-step {
+    padding-left: 32px;
+  }
+
+  .ted-lifecycle-step h3 {
+    font-size: 1.25rem;
+  }
+
+  .ted-magazine-ending {
+    padding: 20px 5px;
+  }
 }
-.ted-editorial-profile img.madison-photo {
+
+/* Remove automatic heading anchor icons on TEDx page */
+
+body:has(.ted-magazine-hero) .anchorjs-link {
+  display: none !important;
+}
+/* TEDx gallery alignment fix */
+
+.ted-magazine-gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
   object-fit: cover;
   object-position: center;
-  object-view-box: inset(30%);
+}
+
+/* Adjust the portrait of Madison and Chantelle */
+
+.ted-magazine-gallery img[src*="madisonchantelle"] {
+  object-position: center 48%;
+}
+
+/* Consistent caption styling */
+
+.ted-magazine-gallery figcaption {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #657268;
+}
+
+/* =========================================
+   LEADERSHIP & COMMUNITY
+   ========================================= */
+
+.leadership-impact {
+  background: #E4EBDD;
+  border-radius: 6px;
+  padding: 30px;
+  margin: 25px 0 40px;
+}
+
+.leadership-impact > p:first-child,
+.leadership-feature-label {
+  color: #365F49;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.leadership-impact p {
+  line-height: 1.8;
+}
+
+.leadership-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: center;
+  padding: 25px 0 15px;
+  margin-top: 20px;
+  border-top: 1px solid #C5D3C5;
+}
+
+.leadership-metric-value {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: #234A38;
+  line-height: 1.2;
+}
+
+.leadership-metrics p {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.leadership-note {
+  font-size: 11px;
+  color: #657268;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.leadership-experiences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin: 25px 0 45px;
+}
+
+.leadership-feature-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.leadership-feature-image {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.leadership-feature-image p,
+.leadership-feature-image figure,
+.leadership-feature-image .quarto-figure {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.leadership-feature-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.leadership-feature-label {
+  margin-top: 20px;
+}
+
+.leadership-feature-label p {
+  margin-bottom: 0;
+}
+
+.leadership-feature-card h3 {
+  font-size: 1.7rem;
+  line-height: 1.3;
+  margin: 10px 0 15px;
+}
+
+.leadership-feature-card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.leadership-feature-card > p:last-child {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+@media (max-width: 768px) {
+
+  .leadership-experiences {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .leadership-impact {
+    padding: 20px;
+  }
+
+  .leadership-metrics {
+    gap: 10px;
+  }
+
+  .leadership-metrics p {
+    font-size: 11px;
+  }
+
+  .leadership-metric-value {
+    font-size: 2rem;
+  }
+}
+/* Leadership photograph adjustments */
+
+.leadership-feature-image img[src*="team2026"] {
+  object-position: center top;
+}
+.leadership-feature-image img[src*="cutephoto"] {
+  object-fit: contain;
+  object-position: center;
+  background: #E4EBDD;
+}
+.leadership-feature-image,
+.leadership-feature-image img {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+}
+
+.leadership-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leadership-feature-image {
+  aspect-ratio: 1 / 1;
+  background: transparent;
+}
+
+.leadership-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leadership-feature-image img[src*="cutephoto"] {
+  object-fit: cover;
+  object-position: center 30%;
+}
+/* =========================================
+   GREEN WEEK VIDEO
+   ========================================= */
+
+.sus-video-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 25px auto 40px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #000;
+}
+
+.sus-video-container video {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  border-radius: 6px;
 }

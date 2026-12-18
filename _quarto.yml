@@ -12,10 +12,14 @@ website:
         text: About Me
       - href: analytics.qmd
         text: Analytics & Research
-      - href: leadership.qmd
-        text: Leadership & Community
-      - href: tedx.qmd
-        text: TEDx
+      - text: Leadership
+        menu:
+          - href: leadership.qmd
+            text: Leadership & Community
+          - href: projects/sustainability.qmd
+            text: ASGCU
+          - href: tedx.qmd
+            text: TEDx
       - href: resume.qmd
         text: Resume
 

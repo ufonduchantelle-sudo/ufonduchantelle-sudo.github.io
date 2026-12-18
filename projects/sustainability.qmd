@@ -1,7 +1,6 @@
-
 ---
 title: "Making Sustainability Meaningful"
-subtitle: "Student leadership, creative strategy, and community engagement"
+subtitle: "Project management, student leadership, and community engagement"
 page-layout: full
 toc: true
 toc-title: "Explore"
@@ -19,21 +18,21 @@ ASSOCIATED STUDENTS OF GRAND CANYON UNIVERSITY · 2023–2026
 
 Sustainability is more than environmental awareness. It is about making conscious choices accessible, meaningful, and engaging for the communities we serve.
 
-Throughout my three years with ASGCU, my involvement in sustainability evolved from campaign execution and creative collaboration to departmental leadership and executive oversight.
+Throughout my three years with ASGCU, my involvement evolved from event planning and campaign execution to departmental leadership and executive oversight.
 
 :::
 
 ## My Role & Evolution
 
-::: {.grid .sus-evolution}
+:::: {.grid .sus-evolution}
 
 ::: {.g-col-12 .g-col-md-4 .sus-role}
 
 ### 2024
 
-**Collaboration & Execution**
+**Planning & Execution**
 
-Contributed to sustainability programming, campaign development, and student engagement, working alongside departmental leadership and the creative team to bring ideas to life.
+Contributed to event planning, campaign coordination, sustainability programming, and on-site execution.
 
 :::
 
@@ -41,9 +40,9 @@ Contributed to sustainability programming, campaign development, and student eng
 
 ### 2025
 
-**Ownership & Creative Direction**
+**Project & Team Management**
 
-Led sustainability initiatives, developed campaign concepts and preliminary visual drafts, collaborated directly with the design team, and guided initiatives from conception to execution.
+Led the Sustainability Department, managing team responsibilities, event logistics, campaign development, and campus-wide initiatives.
 
 :::
 
@@ -51,13 +50,13 @@ Led sustainability initiatives, developed campaign concepts and preliminary visu
 
 ### 2026
 
-**Executive & Strategic Oversight**
+**Executive & Operational Leadership**
 
-As Secretary of Student Initiatives, transitioned from direct campaign leadership to departmental oversight, director development, strategic guidance, and operational management.
-
-:::
+Oversaw three departments, monitored deliverables, developed directors, and supported the execution of branch-wide initiatives.
 
 :::
+
+::::
 
 ## 2024 | Building the Foundation
 
@@ -67,13 +66,13 @@ COLLABORATION & EXECUTION
 
 :::
 
-My first year with ASGCU introduced me to the process of translating sustainability initiatives into meaningful student experiences. Working alongside departmental leadership and the creative team, I contributed to campaign planning, event programming, and student engagement.
+My first year with ASGCU introduced me to the process of translating ideas into meaningful student experiences through event planning, campaign coordination, and collaborative execution.
 
 ### Green Week 2024
 
-Green Week provided an opportunity to make environmental awareness approachable through engaging programming, merchandise, and a cohesive campaign identity.
+Green Week brought environmental awareness to campus through interactive programming, educational activities, and sustainable merchandise.
 
-::: {.grid .sus-campaign}
+::::: {.grid .sus-campaign}
 
 ::: {.g-col-12 .g-col-md-5}
 
@@ -81,7 +80,7 @@ Green Week provided an opportunity to make environmental awareness approachable 
 
 :::
 
-::: {.g-col-12 .g-col-md-7}
+:::: {.g-col-12 .g-col-md-7}
 
 ::: {.sus-sticker-grid .sus-two}
 
@@ -95,21 +94,19 @@ Green Week provided an opportunity to make environmental awareness approachable 
 
 :::
 
-:::
+::::
 
-:::
+:::::
 
 ## 2025 | Turning Vision into Action
 
 ::: {.sus-kicker}
 
-OWNERSHIP & CREATIVE DIRECTION
+OWNERSHIP & PROJECT MANAGEMENT
 
 :::
 
-In my second year, I took greater ownership of sustainability initiatives, expanding my responsibilities beyond campaign execution into creative strategy, concept development, and departmental leadership.
-
-I worked directly with the design team, developed preliminary visual concepts in Canva, and guided the translation of ideas into cohesive student-facing campaigns.
+As Director of Sustainability, I led departmental operations and managed campus-wide initiatives from concept to execution, overseeing event planning, team coordination, programming, and creative collaboration.
 
 ### Green Week 2025
 
@@ -119,9 +116,9 @@ SMALL STEPS, BIG IMPACT
 
 :::
 
-The campaign centered on making sustainability approachable through everyday actions. Its visual identity reinforced the idea that individual choices, however small, can contribute to meaningful collective change.
+Centered around the theme *Mind, Earth, Future*, Green Week 2025 was a five-day initiative designed to make sustainable living accessible through small, intentional everyday actions.
 
-My contributions included campaign development, creative direction, preliminary design concepts, merchandise planning, and collaboration with the design team.
+I led the planning and execution of three educational tabling initiatives and two larger events, coordinating team responsibilities, event logistics, marketing deliverables, and cross-functional collaboration.
 
 ::: {.sus-poster-grid}
 
@@ -131,7 +128,9 @@ My contributions included campaign development, creative direction, preliminary 
 
 :::
 
-#### Campaign Identity & Merchandise
+#### Marketing & Cross-Functional Coordination
+
+I translated programming objectives into creative briefs, defined marketing requirements, developed preliminary concepts in Canva, and collaborated with the design team on promotional materials, merchandise, and video content.
 
 ::: {.sus-sticker-grid}
 
@@ -145,13 +144,24 @@ My contributions included campaign development, creative direction, preliminary 
 
 :::
 
+#### Communicating the Vision
 
+Our promotional video brought the campaign's message to life, illustrating how small, everyday actions can inspire meaningful collective change.
 
-::: {.sus-photo-feature}
+```{=html}
+<div class="sus-video-container">
+  <video controls preload="metadata" playsinline>
+    <source src="../images/Green%20Week%20Video.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</div>
+```
+
+::::: {.sus-photo-feature}
 
 ![](../images/sustainability/cutephoto.jpg){fig-alt="Team members with the sustainability campaign mascot"}
 
-::: {.sus-photo-story}
+:::: {.sus-photo-story}
 
 ::: {.sus-kicker}
 
@@ -159,18 +169,17 @@ BEHIND THE INITIATIVES
 
 :::
 
-### Bringing ideas to life. {.unlisted}
+### From Planning to Execution. {.unlisted}
 
-Behind every campaign was a team of individuals committed to creating meaningful experiences for our student community.
+Behind every initiative was a collaborative process of planning, coordination, and implementation.
 
-From developing campaign identities to coordinating programming and engaging directly with students, our work brought sustainability beyond awareness and into everyday campus life.
+Leading the department meant managing deliverables, coordinating team responsibilities, and balancing creative ambitions with operational realities.
 
 ![](../images/sustainability/susplza2.jpg){fig-alt="Sustainability event display"}
 
-:::
+::::
 
-:::
-
+:::::
 
 ### Green Day 2025
 
@@ -180,9 +189,11 @@ GROW YOUR GOALS
 
 :::
 
-Connecting sustainability with personal growth, Green Day encouraged students to reflect on their goals for the new year through an interactive plant giveaway.
+Connecting sustainability with personal growth, Green Day encouraged students to reflect on their goals through an interactive plant giveaway.
 
-::: {.grid .sus-campaign}
+I guided the initiative from concept to execution, coordinating programming, team responsibilities, and promotional materials.
+
+::::: {.grid .sus-campaign}
 
 ::: {.g-col-12 .g-col-md-5}
 
@@ -190,7 +201,7 @@ Connecting sustainability with personal growth, Green Day encouraged students to
 
 :::
 
-::: {.g-col-12 .g-col-md-7}
+:::: {.g-col-12 .g-col-md-7}
 
 ::: {.sus-sticker-grid .sus-two}
 
@@ -200,10 +211,9 @@ Connecting sustainability with personal growth, Green Day encouraged students to
 
 :::
 
-:::
+::::
 
-:::
-
+:::::
 
 ### Sustainability + Self Care
 
@@ -225,9 +235,7 @@ FEATURED INDIVIDUAL CREATIVE WORK
 
 #### Caring for ourselves and the planet
 
-I personally designed this editorial publication to explore the relationship between personal well-being, intentional living, and environmental responsibility.
-
-Inspired by traditional newspaper layouts, the publication used editorial storytelling to encourage students to reflect on their daily habits and the relationship between self-care and sustainability.
+I personally designed this newspaper-inspired editorial publication to explore the relationship between personal well-being, intentional living, and environmental responsibility.
 
 [Read the original publication](../images/sustainability/SandS.pdf){.btn .btn-outline-primary target="_blank"}
 
@@ -251,7 +259,7 @@ FROM CONCEPT TO COMMUNITY
 
 :::
 
-From interactive activities and educational resources to sustainable merchandise and hundreds of personalized, handwritten letters on compostable, plantable seed paper, our initiatives brought sustainability into everyday campus life, combining environmental responsibility with meaningful human connection.
+From interactive activities and educational resources to sustainable merchandise and hundreds of handwritten letters on compostable, plantable seed paper, our initiatives brought sustainability into everyday campus life.
 
 ::: {.sus-action-gallery}
 
@@ -275,11 +283,9 @@ From interactive activities and educational resources to sustainable merchandise
 
 :::
 
-
-
 ## 2026 | From Leading Initiatives to Leading Leaders
 
-::: {.sus-executive-feature}
+:::::: {.sus-executive-feature}
 
 ::: {.sus-kicker}
 
@@ -291,24 +297,19 @@ EXECUTIVE & STRATEGIC OVERSIGHT
 
 *Executive Leader of the Initiatives Branch*
 
-In my final year, my responsibilities expanded beyond sustainability into executive leadership. As Secretary of Student Initiatives, I oversaw the operations of three departments: Sustainability, First Generation, and Freshman Class Council.
+In my final year, my responsibilities expanded beyond sustainability into executive leadership, overseeing the operations of three departments: Sustainability, First Generation, and Freshman Class Council.
 
-Having previously worked directly on sustainability campaigns, I brought firsthand experience to my role supporting the next generation of departmental leadership.
+My focus shifted from managing individual initiatives to equipping directors with the guidance, resources, and autonomy needed to execute their own visions.
 
-My focus shifted from developing individual initiatives to equipping directors with the guidance, resources, and autonomy needed to execute their own visions.
-
-Through weekly meetings, I monitored deliverables, reviewed deadlines, provided training, advised directors, and supported teams in navigating operational challenges. I adapted my level of involvement based on each director's needs, stepping into more hands-on roles when additional support was required.
-
+Through weekly meetings, I monitored deliverables, reviewed deadlines, provided training, and supported directors in navigating operational challenges, stepping into more hands-on roles when additional support was required.
 
 ### Impact Across the Initiatives Branch
 
-During my tenure as Secretary of Student Initiatives, I provided executive oversight across three departments: Sustainability, First Generation, and Freshman Class Council.
+Together, our teams delivered 41 events and initiatives, generating 6,443 recorded event attendances.
 
-Together, our teams delivered 41 events and initiatives, generating 6,443 recorded event attendances against an initial target of 4,000.
+::::: {.grid .case-metrics}
 
-:::: {.grid .case-metrics}
-
-::: {.g-col-6 .g-col-md-3 .case-metric}
+:::: {.g-col-6 .g-col-md-3 .case-metric}
 
 ::: {.metric-value}
 
@@ -322,9 +323,9 @@ Recorded Attendance
 
 :::
 
-:::
+::::
 
-::: {.g-col-6 .g-col-md-3 .case-metric}
+:::: {.g-col-6 .g-col-md-3 .case-metric}
 
 ::: {.metric-value}
 
@@ -338,25 +339,25 @@ Events & Initiatives
 
 :::
 
-:::
+::::
 
-::: {.g-col-6 .g-col-md-3 .case-metric}
+:::: {.g-col-6 .g-col-md-3 .case-metric}
 
 ::: {.metric-value}
 
-161%
+38
 
 :::
 
 ::: {.metric-label}
 
-Reported Goal Attainment
+Branch Team Members
 
 :::
 
-:::
+::::
 
-::: {.g-col-6 .g-col-md-3 .case-metric}
+:::: {.g-col-6 .g-col-md-3 .case-metric}
 
 ::: {.metric-value}
 
@@ -370,9 +371,9 @@ Departments Overseen
 
 :::
 
-:::
-
 ::::
+
+:::::
 
 ### Departmental Impact
 
@@ -384,11 +385,9 @@ Departments Overseen
 | Branch-wide Programming | 1 | 633 |
 | **Total** | **41** | **6,443** |
 
-These outcomes reflect the collective efforts of our directors, team members, and campus partners. My responsibilities centered on developing student leaders, aligning departmental objectives, monitoring progress, and providing strategic and operational support.
+These outcomes reflect the collective efforts of our directors, team members, and campus partners.
 
-Our branch-wide Sweet Life event also demonstrated
-year-over-year growth, increasing attendance from
-500 to 633 students, representing a 26.6% increase.
+Our branch-wide Sweet Life event also demonstrated year-over-year growth, increasing attendance from 500 to 633, representing a 26.6% increase.
 
 ::: {.sus-credit}
 
@@ -396,8 +395,7 @@ Source: ASGCU Initiatives Branch internal programming records, 2025–2026. Atte
 
 :::
 
-
-::: {.grid .sus-responsibilities}
+:::: {.grid .sus-responsibilities}
 
 ::: {.g-col-12 .g-col-md-4}
 
@@ -423,22 +421,20 @@ Initiative development, decision-making, and organizational continuity.
 
 :::
 
-:::
+::::
 
 [Explore My Broader Leadership Experience](../leadership.qmd){.btn .btn-outline-success}
 
-:::
+::::::
 
 ## Beyond the Campaigns
 
-My three years in sustainability taught me that leadership takes different forms. Sometimes it means creating, sometimes it means collaborating, and sometimes it means giving others the guidance and autonomy to create something of their own.
+My three years with ASGCU strengthened my ability to manage projects, coordinate teams, and translate strategic objectives into actionable initiatives.
 
-From contributing to campaigns to leading a department and eventually overseeing an entire branch, each experience strengthened my ability to connect strategy with execution while remaining intentional about the people behind the work.
-
-These experiences continue to shape how I approach business problems today: understanding people, identifying opportunities, developing strategies, and translating ideas into meaningful outcomes.
+These experiences continue to shape how I approach business problems, particularly where strategy, collaboration, and execution intersect.
 
 ::: {.sus-credit}
 
-**Creative credits:** Campaign graphics and merchandise artwork were produced by the ASGCU and GCU Student Engagement design teams in collaboration with departmental leadership. My contributions varied by campaign and included planning, concept development, creative direction, and preliminary visual drafts. The Sustainability + Self Care editorial publication was personally designed by me. My 2026 contributions primarily involved executive oversight, advisory leadership, and director development.
+**Creative credits:** Campaign graphics, video, and merchandise artwork were produced by the ASGCU and GCU Student Engagement design teams in collaboration with departmental leadership. My contributions included event planning, project management, concept development, creative direction, and preliminary visual drafts. The Sustainability + Self Care editorial publication was personally designed by me.
 
-:::
+::::

@@ -46,9 +46,9 @@ Statistical modeling, rider segmentation, geospatial analysis, demand patterns, 
 
 Python · Pandas · SciPy · Statsmodels · Plotly · Streamlit
 
-[View Case Study](projects/citibike.qmd){.btn .btn-primary}
+[Explore Live Application ↗](https://nyccitibike-explorer.streamlit.app)
 
-[Live Dashboard](https://nyccitibike-explorer.streamlit.app/){.btn .btn-outline-primary target="_blank"}
+[View Source Code ↗](https://github.com/ufonduchantelle-sudo/-nyc-citibike-analytics)
 
 :::
 
